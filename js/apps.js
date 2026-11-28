@@ -536,7 +536,7 @@ const APPS = [
     category: "Werkzeuge",
     icon: "img/apps/maki-link.svg",
     art: "img/art/vergleich.svg",
-    status: "bald",
+    status: "apk",
     play: "",
     neu: true,
     privacy: "Kein Konto, kein Tracking – die App öffnet nur deine Adressen",
