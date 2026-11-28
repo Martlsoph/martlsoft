@@ -502,6 +502,12 @@ const APPS = [
       "Verlauf mit Suche, Favoriten und CSV-Export – auch abschaltbar",
       "Deutsch, Englisch, Spanisch (auch dominikanisch), Französisch und Italienisch",
       "Keine Internet-Berechtigung, keine Werbung, kein Konto"
+    ],
+    screenshots: [
+      "img/screenshots/maki-qr-handy-ergebnis.png",
+      "img/screenshots/maki-qr-handy-erzeugen.png",
+      "img/screenshots/maki-qr-handy-verlauf.png",
+      "img/screenshots/maki-qr-handy-einstellungen.png"
     ]
   },
   {
@@ -526,6 +532,12 @@ const APPS = [
       "Wett-Werbung per Schalter ausblenden",
       "Lesemodus, Suche, Wischen ins Archiv und offline lesen",
       "Deutsch, Englisch, Spanisch (auch dominikanisch), Französisch und Italienisch"
+    ],
+    screenshots: [
+      "img/screenshots/maki-sport-feed.png",
+      "img/screenshots/maki-sport-artikel.png",
+      "img/screenshots/maki-sport-katalog.png",
+      "img/screenshots/maki-sport-quellen.png"
     ]
   },
   {
@@ -548,6 +560,10 @@ const APPS = [
       "Zugangsschlüssel werden auf der Kachel nicht angezeigt",
       "Externe Adressen öffnen sich im normalen Browser",
       "Kein Konto, keine Werbung, kein Tracking"
+    ],
+    screenshots: [
+      "img/screenshots/maki-link-uebersicht.png",
+      "img/screenshots/maki-link-neu.png"
     ]
   },
   {
@@ -571,6 +587,11 @@ const APPS = [
       "Mehrere Profile mit eigenem Lernstand und gemeinsamer Rangliste",
       "Installierbar und offline nutzbar",
       "Kein Konto, kein Server, kein Tracking"
+    ],
+    screenshots: [
+      "img/screenshots/maki-quiz-handy-start.png",
+      "img/screenshots/maki-quiz-handy-frage.png",
+      "img/screenshots/maki-quiz-handy-antwort.png"
     ]
   },
   {
@@ -595,6 +616,10 @@ const APPS = [
       "Google Drive für Desktop direkt öffnen",
       "Am Handy im Heim-WLAN ansehen (nur Lesen)",
       "Läuft auf deinem PC, nichts wird hochgeladen"
+    ],
+    screenshots: [
+      "img/screenshots/maki-view-pc-vorschau.png",
+      "img/screenshots/maki-view-pc-grossansicht.png"
     ]
   },
   {
@@ -616,6 +641,9 @@ const APPS = [
       "Ordner aus dem Explorer ins Fenster ziehen",
       "Die Ordner selbst werden nie gelöscht",
       "Kein Internet, kein Konto, keine Administratorrechte"
+    ],
+    screenshots: [
+      "img/screenshots/maki-start-pc-fenster.png"
     ]
   }
 ];
