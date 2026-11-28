@@ -32,6 +32,21 @@
     <a id="home" href="/">Zur Startseite von Martlsoft</a>
   </main>
   <script>
+    (function () {
+      var t = { en: ["Page not found", "Nothing landed here", "Sorry, this page does not exist (any more). Maybe there is a typo in the address.", "Go to the Martlsoft home page"],
+        fr: ["Page introuvable", "Rien n’a atterri ici", "Désolé, cette page n’existe pas (ou plus). Il y a peut-être une faute de frappe dans l’adresse.", "Retour à l’accueil de Martlsoft"],
+        es: ["Página no encontrada", "Aquí no ha aterrizado nada", "Lo siento, esta página no existe (o ya no existe). Quizá haya un error en la dirección.", "Ir a la página de inicio de Martlsoft"],
+        it: ["Pagina non trovata", "Qui non è atterrato niente", "Purtroppo questa pagina non esiste (più). Forse c’è un errore nell’indirizzo.", "Vai alla pagina iniziale di Martlsoft"],
+        "pt-BR": ["Página não encontrada", "Nada pousou aqui", "Esta página não existe (mais). Talvez haja um erro de digitação no endereço.", "Ir para a página inicial da Martlsoft"],
+        "pt-PT": ["Página não encontrada", "Nada aterrou aqui", "Esta página não existe (ou já não existe). Talvez haja uma gralha no endereço.", "Ir para a página inicial da Martlsoft"] };
+      var l; try { l = localStorage.getItem("lang"); } catch (x) {}
+      l = (l || navigator.language || "de").toLowerCase();
+      var k = l.indexOf("pt") === 0 ? (l === "pt-pt" ? "pt-PT" : "pt-BR") : l.split("-")[0];
+      var v = t[k] || (k === "de" ? null : t.en);
+      if (!v) return;
+      document.documentElement.lang = t[k] ? k : "en"; document.title = v[0] + " | Martlsoft";
+      document.querySelector("h1").textContent = v[1]; document.querySelector("p").textContent = v[2]; document.getElementById("home").textContent = v[3];
+    })();
     // Auf GitHub Pages liegt die Seite unter /martlsoft/, bei IONOS direkt unter /
     if (location.hostname.endsWith("github.io")) document.getElementById("home").href = "/" + location.pathname.split("/")[1] + "/";
   </script>

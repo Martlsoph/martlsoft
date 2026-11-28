@@ -480,5 +480,142 @@ const APPS = [
       "img/screenshots/maki-news-quellen.png",
       "img/screenshots/maki-news-filter.png"
     ]
+  },
+  {
+    id: "maki-qr",
+    name: "MaKi.QR",
+    tagline: "QR- & Barcode-Scanner",
+    short: "QR-Codes und Barcodes scannen und selbst erzeugen – ohne Werbung, ohne Konto, ohne Internet.",
+    category: "Werkzeuge",
+    icon: "img/apps/maki-qr.svg",
+    art: "img/art/text.svg",
+    status: "bald",
+    play: "",
+    neu: true,
+    description: "MaKi.QR liest QR-Codes und Strichcodes blitzschnell mit der Kamera oder aus einem Bild. Du siehst vorher, was dahintersteckt: Links werden ohne Internet geprüft, nichts wird von selbst geöffnet. WLAN-Zugänge, Kontakte, Termine und mehr erkennt die App, und eigene QR-Codes erstellst du mit wenigen Tipps. Dein Verlauf bleibt auf deinem Handy.",
+    features: [
+      "QR, EAN, UPC, Code 39/93/128, Data Matrix, PDF417, Aztec und mehr",
+      "Taschenlampe, Zoom, Serienscan, Codes aus Bildern lesen",
+      "Links vorab prüfen – nichts wird automatisch geöffnet",
+      "WLAN, Kontakt, E-Mail, Telefon, SMS, Termin und Standort erkennen",
+      "Eigene QR-Codes für Text, Link, WLAN und Kontakt erzeugen",
+      "Verlauf mit Suche, Favoriten und CSV-Export – auch abschaltbar",
+      "Deutsch, Englisch, Spanisch (auch dominikanisch), Französisch und Italienisch",
+      "Keine Internet-Berechtigung, keine Werbung, kein Konto"
+    ]
+  },
+  {
+    id: "maki-sport",
+    name: "MaKi.SPORT",
+    tagline: "Sport-News nach deinem Geschmack",
+    short: "Sport-Nachrichten aus den Quellen, die du willst – mit Favoriten und Spoiler-Schutz.",
+    category: "Lesen",
+    icon: "img/apps/maki-sport.svg",
+    art: "img/art/text.svg",
+    status: "bald",
+    play: "",
+    neu: true,
+    privacy: "Kein Konto, kein Tracking – Quellen und Artikel bleiben auf deinem Handy",
+    description: "MaKi.SPORT sammelt Sport-Nachrichten an einem Ort. Du wählst deine Sportarten aus einem Katalog mit geprüften Quellen oder fügst eigene hinzu. Artikel werden passenden Sport-Tabs zugeordnet, deine Lieblingsvereine und Sportler stehen oben. Wer ein Spiel erst später sehen will, schaltet den Spoiler-Schutz ein. Ohne Werbung, ohne Konto, ohne Tracking.",
+    features: [
+      "Katalog mit 14 Bereichen und vielen geprüften Quellen, eigene Quellen per Adresse",
+      "Automatisches Einsortieren in Sport-Tabs",
+      "Favoriten: Vereine, Fahrer und Spieler stehen oben",
+      "Spoiler-Schutz für Ergebnisse",
+      "Links zu Live-Tickern und Tabellen",
+      "Wett-Werbung per Schalter ausblenden",
+      "Lesemodus, Suche, Wischen ins Archiv und offline lesen",
+      "Deutsch, Englisch, Spanisch (auch dominikanisch), Französisch und Italienisch"
+    ]
+  },
+  {
+    id: "maki-link",
+    name: "MaKi.LINK",
+    tagline: "Heimnetz-Adressen als Kacheln",
+    short: "Router, Drucker, PC: deine Adressen im Heimnetz als große Kacheln statt als Lesezeichen.",
+    category: "Werkzeuge",
+    icon: "img/apps/maki-link.svg",
+    art: "img/art/vergleich.svg",
+    status: "bald",
+    play: "",
+    neu: true,
+    privacy: "Kein Konto, kein Tracking – die App öffnet nur deine Adressen",
+    description: "MaKi.LINK legt die Adressen aus deinem WLAN – etwa Router, Drucker oder deinen PC – als große Kacheln auf den Bildschirm. Antippen öffnet die Seite im Vollbild ohne Adresszeile. Adressen übernimmst du auch direkt aus dem Browser über „Teilen“. Alles wird nur auf deinem Handy gespeichert.",
+    features: [
+      "Große Kacheln für Adressen im Heimnetz",
+      "Seiten im Vollbild ohne Adresszeile",
+      "Adresse aus dem Browser per „Teilen“ übernehmen",
+      "Zugangsschlüssel werden auf der Kachel nicht angezeigt",
+      "Externe Adressen öffnen sich im normalen Browser",
+      "Kein Konto, keine Werbung, kein Tracking"
+    ]
+  },
+  {
+    id: "maki-quiz",
+    name: "MaKi.QUIZ",
+    tagline: "Quiz & Lernen",
+    short: "Quiz für Allgemeinwissen und zum Lernen – läuft im Browser, auch offline.",
+    category: "Lernen",
+    icon: "img/apps/maki-quiz.svg",
+    art: "img/art/aufgaben.svg",
+    status: "soon",
+    play: "",
+    neu: true,
+    platform: "windows",
+    privacy: "Kein Konto, kein Tracking – Spielstände bleiben in deinem Browser",
+    platformText: "Für den Browser unter Windows",
+    description: "MaKi.QUIZ ist eine Quiz- und Lern-App für Allgemeinwissen, Beruf, Sprachen und Lesetexte. Eine Runde hat zehn Fragen in drei Schwierigkeitsstufen. Mehrere Profile haben jeweils einen eigenen Lernstand. Die App läuft im Browser, lässt sich installieren und funktioniert nach dem ersten Laden auch ohne Internet.",
+    features: [
+      "Allgemeinwissen in vielen Themen",
+      "Leicht, mittel, schwer – Runden mit 10 Fragen",
+      "Mehrere Profile mit eigenem Lernstand und gemeinsamer Rangliste",
+      "Installierbar und offline nutzbar",
+      "Kein Konto, kein Server, kein Tracking"
+    ]
+  },
+  {
+    id: "maki-view",
+    name: "MaKi.VIEW",
+    tagline: "Dateivorschau mit Zoom",
+    short: "Ordner voller Fotos, PDFs und Dokumente als große Vorschauen durchsehen. Für Windows.",
+    category: "Werkzeuge",
+    icon: "img/apps/maki-view.svg",
+    art: "img/art/dateien.svg",
+    status: "soon",
+    play: "",
+    neu: true,
+    platform: "windows",
+    privacy: "Kein Konto, kein Tracking – deine Dateien bleiben bei dir",
+    description: "MaKi.VIEW zeigt den Inhalt eines Ordners als große Vorschaubilder – Fotos, PDFs, Word- und Excel-Dateien und mehr. Mit Zoom und Großansicht findest du schnell die richtige Datei, PDF-Seiten speicherst du als Bild. Auch Google Drive für Desktop wird unterstützt, und im Heim-WLAN kannst du die Vorschau am Handy ansehen. Es wird nichts hochgeladen.",
+    features: [
+      "Große Vorschauen mit stufenloser Größe",
+      "Großansicht mit Zoom und Verschieben",
+      "PDF-Seiten als PNG speichern",
+      "Suche auch in Unterordnern",
+      "Google Drive für Desktop direkt öffnen",
+      "Am Handy im Heim-WLAN ansehen (nur Lesen)",
+      "Läuft auf deinem PC, nichts wird hochgeladen"
+    ]
+  },
+  {
+    id: "maki-start",
+    name: "MaKi.START",
+    tagline: "Schnellzugriff aufräumen",
+    short: "Den Schnellzugriff im Windows-Explorer bequem aufräumen: anheften und entfernen. Für Windows.",
+    category: "Werkzeuge",
+    icon: "img/apps/maki-start.svg",
+    art: "img/art/dateien.svg",
+    status: "soon",
+    play: "",
+    neu: true,
+    platform: "windows",
+    description: "MaKi.START räumt den Schnellzugriff des Windows-Explorers auf. Du siehst angeheftete und häufig verwendete Ordner in zwei Listen, heftest mehrere Ordner auf einmal an oder entfernst sie gesammelt. Die Ordner selbst bleiben unverändert. Kein Internet, kein Konto, keine Administratorrechte.",
+    features: [
+      "Angeheftete und häufig verwendete Ordner auf einen Blick",
+      "Mehrere Ordner auf einmal anheften oder entfernen",
+      "Ordner aus dem Explorer ins Fenster ziehen",
+      "Die Ordner selbst werden nie gelöscht",
+      "Kein Internet, kein Konto, keine Administratorrechte"
+    ]
   }
 ];
