@@ -1,4 +1,4 @@
-# Erstellt neben dem Website-Ordner den Ordner "Martlsoft-IONOS-Upload" mit genau den Dateien, die auf den IONOS-Webspace gehören.
+﻿# Erstellt neben dem Website-Ordner den Ordner "Martlsoft-IONOS-Upload" mit genau den Dateien, die auf den IONOS-Webspace gehören.
 # Dabei wird in der Datenschutzerklärung der GitHub-Absatz gegen den IONOS-Absatz getauscht.
 # Starten: Rechtsklick auf diese Datei -> "Mit PowerShell ausführen"
 
@@ -10,7 +10,7 @@ if (Test-Path $out) { Remove-Item $out -Recurse -Force }
 New-Item -ItemType Directory $out | Out-Null
 
 # Nur die Website-Dateien kopieren (kein .git, keine Anleitungen, kein Skript)
-$skip = @(".git", ".gitignore", ".nojekyll", "ANLEITUNG-IONOS.md", "TODO.md", "daten", "bilder")
+$skip = @(".git", ".gitignore", ".nojekyll", "ANLEITUNG-IONOS.md", "TODO.md", "daten")
 Get-ChildItem $src -Force | Where-Object { $skip -notcontains $_.Name -and $_.Extension -ne ".ps1" } | ForEach-Object {
   Copy-Item $_.FullName -Destination $out -Recurse -Force
 }
