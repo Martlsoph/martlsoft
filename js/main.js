@@ -113,7 +113,7 @@
         </li>`).join("")}
       </ol>
       ${g.faq ? `<div class="faq reveal"><h3>Häufige Fragen</h3>${g.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${f.a}</p></details>`).join("")}</div>` : ""}
-      <p class="guide-help reveal">Du kommst nicht weiter? Schreib mir einfach: <a href="mailto:martlshop.co@gmail.com">martlshop.co@gmail.com</a>. Ich helfe dir gern.</p>
+      <p class="guide-help reveal">Du kommst nicht weiter? Schreib mir einfach: <a href="mailto:service@martlsoft.com">service@martlsoft.com</a>. Ich helfe dir gern.</p>
     </section>`;
   }
 
@@ -141,7 +141,7 @@
         <div class="box reveal"><h3>Voraussetzungen</h3><p>${esc(d.requirements)}</p>
           <h3>Echtheit prüfen</h3><p>Lade ${esc(a.name)} nur hier von martlsoft.com. Wer sichergehen will: In PowerShell <code>Get-FileHash Dateiname</code> eingeben und mit der Prüfsumme oben vergleichen. Stimmt sie nicht überein, die Datei bitte nicht starten.</p>
           <h3>Lizenz</h3><p>Kostenlos für private und berufliche Nutzung. Weitergabe nur über martlsoft.com – Details in den <a href="lizenz.html">Lizenzbedingungen</a>.</p>
-          <p><a href="datenschutz.html#${esc(a.id)}">Datenschutz</a> · <a href="lizenz.html">Lizenz</a> · <a href="impressum.html">Impressum</a> · Fragen: <a href="mailto:martlshop.co@gmail.com">martlshop.co@gmail.com</a></p></div>
+          <p><a href="datenschutz.html#${esc(a.id)}">Datenschutz</a> · <a href="lizenz.html">Lizenz</a> · <a href="impressum.html">Impressum</a> · Fragen: <a href="mailto:service@martlsoft.com">service@martlsoft.com</a></p></div>
       </div>
     </section>`;
   }

@@ -306,9 +306,10 @@ const APPS = [
       "Großer Ein/Aus-Knopf und ein Regler bis +20 dB",
       "Schnellwahl-Stufen: 25 %, 50 %, 75 %, 100 %",
       "Kachel für die Schnelleinstellungen",
-      "Benachrichtigung mit „– 10 %“, „Aus“ und „+ 10 %“",
+      "Benachrichtigung mit „– 10 %“, „Ausschalten“ und „+ 10 %“",
       "Kopfhörer-Schutz begrenzt den Boost automatisch",
-      "Startet auf Wunsch nach dem Neustart wieder"
+      "Startet auf Wunsch nach dem Neustart wieder",
+      "Deutsch, Englisch, Französisch und Spanisch (auch dominikanisches Spanisch)"
     ],
     screenshots: [
       "img/screenshots/maki-volume-boost-an.png",
@@ -333,7 +334,8 @@ const APPS = [
       "Spielt Musik und Videos von deinem Gerät",
       "Eigene Playlists anlegen und importieren",
       "Wiedergabe im Hintergrund und auf dem Sperrbildschirm",
-      "Keine Werbung, kein Internetzugriff"
+      "Keine Werbung, kein Internetzugriff",
+      "Deutsch, Englisch, Französisch und Spanisch"
     ],
     screenshots: [
       "img/screenshots/maki-blauklang-player.png",
