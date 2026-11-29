@@ -500,7 +500,7 @@ const APPS = [
       "WLAN, Kontakt, E-Mail, Telefon, SMS, Termin und Standort erkennen",
       "Eigene QR-Codes für Text, Link, WLAN und Kontakt erzeugen",
       "Verlauf mit Suche, Favoriten und CSV-Export – auch abschaltbar",
-      "Deutsch, Englisch, Spanisch (auch dominikanisch), Französisch und Italienisch",
+      "Deutsch, Englisch, Spanisch (auch dominikanisch), Französisch und Portugiesisch (Brasilien und Portugal)",
       "Keine Internet-Berechtigung, keine Werbung, kein Konto"
     ],
     screenshots: [
