@@ -86,7 +86,7 @@ Auftrag: `app.dev\251126.todo.claude-code-auftrag-martlsoft-downloads.md`
 ## 4c. Play-Links (30.11.2026)
 
 - [x] MaKi.VOL und MaKi.LUPE: `status: "play"` mit Play-Link; Status-Schildchen grün (verfügbar) / gelb (noch nicht da)
-- [ ] IONOS hochladen und prüfen
+- [x] IONOS hochgeladen und live geprüft (30.11.2026 mittags)
 - [ ] MaKi.SOUND (am 30.11. eingereicht): nach Freigabe `play`-Link und `status: "play"`, erneut hochladen
 
 ## 4b. MaKi.LUPE auf der Webseite (30.11.2026)
@@ -96,7 +96,7 @@ Auftrag: `app.dev\251126.todo.claude-code-auftrag-martlsoft-downloads.md`
 - [x] **IONOS hochgeladen** (30.11.2026, live geprüft: App-Eintrag, Bilder, Datenschutz)
 - [ ] Datenschutz-Abschnitt gegenlesen
 - [x] 30.11.2026: MaKi.LUPE bei Google Play zur Prüfung eingereicht
-- [x] 30.11.2026: freigegeben; `status: "play"` mit Link, Version 10 – **IONOS-Upload offen**
+- [x] 30.11.2026: freigegeben; `status: "play"` mit Link, Version 10, auf IONOS live
 
 ## 5. Später / Ideen
 
