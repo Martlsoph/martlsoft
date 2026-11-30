@@ -511,6 +511,34 @@ const APPS = [
     ]
   },
   {
+    id: "maki-lupe",
+    name: "MaKi.LUPE",
+    tagline: "Digitale Lupe mit Licht",
+    short: "Kleingedrucktes groß lesen – mit Licht, Standbild und starkem Kontrast. Ohne Werbung, ohne Internet.",
+    category: "Werkzeuge",
+    icon: "img/apps/maki-lupe.svg",
+    art: "img/art/text.svg",
+    status: "bald",
+    play: "",
+    neu: true,
+    description: "MaKi.LUPE macht Kleingedrucktes groß: Beipackzettel, Preisschilder, Typenschilder oder die Speisekarte. Die App ist bewusst einfach, mit großen Knöpfen unten, die man mit dem Daumen erreicht. Das Bild lässt sich einfrieren, in Ruhe lesen und auf Wunsch speichern oder teilen.",
+    features: [
+      "Zoom mit zwei Fingern, mit großen Knöpfen (1×, 2×, 4×, 8×) oder den Lautstärketasten",
+      "Licht ein- und ausschalten, Tippen stellt scharf",
+      "Standbild: weiter vergrößern, verschieben, speichern oder teilen",
+      "Kontrast: Normal, Invertiert oder Gelb auf Schwarz",
+      "Merkt sich Zoomstufe und Kontrast",
+      "Deutsch, Englisch, Spanisch (auch dominikanisch), Französisch, Italienisch und Portugiesisch (Brasilien und Portugal)",
+      "Nur die Kamera-Berechtigung – kein Internet, keine Werbung, kein Konto"
+    ],
+    screenshots: [
+      "img/screenshots/maki-lupe-handy-lupe.png",
+      "img/screenshots/maki-lupe-handy-standbild.png",
+      "img/screenshots/maki-lupe-handy-kontrast.png",
+      "img/screenshots/maki-lupe-handy-invertiert.png"
+    ]
+  },
+  {
     id: "maki-sport",
     name: "MaKi.SPORT",
     tagline: "Sport-News nach deinem Geschmack",

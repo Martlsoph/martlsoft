@@ -83,6 +83,15 @@ Auftrag: `app.dev\251126.todo.claude-code-auftrag-martlsoft-downloads.md`
 - [ ] **Etwa Mai 2027:** Anschrift auf Estweg 6, 86872 Scherstetten umstellen (Entscheidung 25.11.2026: bis dahin bleibt Nußbaumstr. 3, Schwabmünchen – passt zu Gewerbe-Anmeldung und D-U-N-S). Dann zusammen ändern: Gewerbe, D&B/D-U-N-S, Google Play, Impressum, Datenschutz, Startseite („Martin aus …“, Fußzeile), MaKi.DELTA-Menü (neue Version bauen)
 - Später (Stufe 2+): Code-Signatur (Zertifikat oder Microsoft Store), kostenlose Lizenz mit E-Mail über Lemon Squeezy/Gumroad/Payhip, R8/Obfuskation bei Android-Release-Builds, Marke „Martlsoft“ beim DPMA
 
+## 4b. MaKi.LUPE auf der Webseite (30.11.2026)
+
+- [x] 30.11.2026: App-Eintrag `maki-lupe` (Status „bald“) mit Symbol, 4 Screenshots, Texten in allen
+      Website-Sprachen und Datenschutz-Abschnitt `datenschutz.html#maki-lupe`; `VERSION` 9 / `?v=9`; auf GitHub gepusht
+- [ ] **IONOS hochladen** (`IONOS-Paket-erstellen.ps1`, dann `website-werkzeuge\IONOS-Hochladen.ps1` im Repo
+      maki-apps, Passwort selbst eintippen) – vorher nimmt Google die Datenschutz-Adresse nicht an
+- [ ] Datenschutz-Abschnitt gegenlesen
+- [ ] Nach Freigabe bei Google Play: `play`-Link eintragen, `status: "play"`, erneut hochladen
+
 ## 5. Später / Ideen
 
 - [ ] Pro-Version (Freemium): Basis bleibt kostenlos, neue Extras gegen 1 €/Monat bzw. 10 €/Jahr. Am besten zuerst beim MaKi.TRANS (Übersetzen ohne eigenen Schlüssel). Vorher: Zahlungsprofil in der Play Console, Gewerbe/Steuer klären, Texte und Datenschutz anpassen.
