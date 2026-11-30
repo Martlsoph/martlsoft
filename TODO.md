@@ -87,8 +87,7 @@ Auftrag: `app.dev\251126.todo.claude-code-auftrag-martlsoft-downloads.md`
 
 - [x] 30.11.2026: App-Eintrag `maki-lupe` (Status „bald“) mit Symbol, 4 Screenshots, Texten in allen
       Website-Sprachen und Datenschutz-Abschnitt `datenschutz.html#maki-lupe`; `VERSION` 9 / `?v=9`; auf GitHub gepusht
-- [ ] **IONOS hochladen** (`IONOS-Paket-erstellen.ps1`, dann `website-werkzeuge\IONOS-Hochladen.ps1` im Repo
-      maki-apps, Passwort selbst eintippen) – vorher nimmt Google die Datenschutz-Adresse nicht an
+- [x] **IONOS hochgeladen** (30.11.2026, live geprüft: App-Eintrag, Bilder, Datenschutz)
 - [ ] Datenschutz-Abschnitt gegenlesen
 - [ ] Nach Freigabe bei Google Play: `play`-Link eintragen, `status: "play"`, erneut hochladen
 
