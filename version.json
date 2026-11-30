@@ -1,6 +1,6 @@
 {
     "hinweis":  "Aktuelle Versionen der Martlsoft-Windows-Programme. Wird von Pruefsummen-erstellen.ps1 erzeugt - nicht von Hand aendern.",
-    "erstellt":  "2026-11-25",
+    "erstellt":  "2026-11-30",
     "apps":  {
                  "maki-delta":  {
                                     "name":  "MaKi.DELTA",
@@ -20,6 +20,24 @@
                                                             }
                                                 }
                                 },
+                 "maki-quiz":  {
+                                   "name":  "MaKi.QUIZ",
+                                   "version":  "1.0.0",
+                                   "datum":  "2026-11-30",
+                                   "seite":  "https://martlsoft.com/app.html?id=maki-quiz#download",
+                                   "dateien":  {
+                                                   "setup":  {
+                                                                 "datei":  "MaKi.QUIZ-Setup-1.0.0.exe",
+                                                                 "groesse":  2309618,
+                                                                 "sha256":  "2b816abf441ee285ac72b79c38512a1d921b4ca22677a6cec3ac56d88dbd9281"
+                                                             },
+                                                   "zip":  {
+                                                               "datei":  "MaKi.QUIZ-1.0.0-portable.zip",
+                                                               "groesse":  249790,
+                                                               "sha256":  "742726e67227f237a98ad1671215a8797d344b262c35abf75fe87c134895f49a"
+                                                           }
+                                               }
+                               },
                  "maki-weather":  {
                                       "name":  "MaKi.WEATHER",
                                       "version":  "1.0.12",

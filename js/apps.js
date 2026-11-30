@@ -598,29 +598,64 @@ const APPS = [
     id: "maki-quiz",
     name: "MaKi.QUIZ",
     tagline: "Quiz & Lernen",
-    short: "Quiz für Allgemeinwissen und zum Lernen – läuft im Browser, auch offline.",
+    short: "Über 1.000 Quizfragen von Geschichte bis Physik – leicht, mittel, schwer. Für Windows, bald auch für Android.",
     category: "Lernen",
+    platform: "windows",
     icon: "img/apps/maki-quiz.svg",
     art: "img/art/aufgaben.svg",
-    status: "soon",
+    status: "windows",
+    badge: "Für Windows · bald Android",
+    playSoon: true,
+    privacy: "Kein Konto, kein Tracking – Spielstände bleiben auf deinem Gerät",
+    platformText: "Für Windows 10 und 11 · bald für Android",
     play: "",
     neu: true,
-    platform: "windows",
-    privacy: "Kein Konto, kein Tracking – Spielstände bleiben in deinem Browser",
-    platformText: "Für den Browser unter Windows",
-    description: "MaKi.QUIZ ist eine Quiz- und Lern-App für Allgemeinwissen, Beruf, Sprachen und Lesetexte. Eine Runde hat zehn Fragen in drei Schwierigkeitsstufen. Mehrere Profile haben jeweils einen eigenen Lernstand. Die App läuft im Browser, lässt sich installieren und funktioniert nach dem ersten Laden auch ohne Internet.",
+    description: "MaKi.QUIZ ist dein Quiz zum Mitlernen: Über 1.000 Fragen aus Geschichte, Geografie, Biologie, Chemie, Physik, Mathematik, Deutsch und Literatur, Kunst und Musik, Sport, Technik sowie Religion und Philosophie – vom leichten Einstieg bis zum Abiturniveau. Eine Runde hat zehn Fragen, du wählst Schwierigkeit und Thema. Mehrere Profile haben jeweils einen eigenen Lernstand, Ranglisten und Pokale sorgen für Ehrgeiz. Fragen, die du falsch beantwortet hast, übst du gezielt als Wackelkandidaten nach. Die App läuft komplett offline, ohne Konto und ohne Werbung. Die Windows-Version kannst du hier kostenlos herunterladen, die Android-Version kommt bald zu Google Play.",
     features: [
-      "Allgemeinwissen in vielen Themen",
-      "Leicht, mittel, schwer – Runden mit 10 Fragen",
-      "Mehrere Profile mit eigenem Lernstand und gemeinsamer Rangliste",
-      "Installierbar und offline nutzbar",
-      "Kein Konto, kein Server, kein Tracking"
+      "Über 1.000 Fragen in 12 Themen, leicht, mittel und schwer",
+      "Vier Fragetypen: Multiple Choice, Lückentext, Wahr/Falsch und Eingabe",
+      "Runden mit 10 Fragen, Auswahl nach Thema oder Bereich",
+      "Mehrere Profile mit eigenem Lernstand, gemeinsame Ranglisten für Woche, Monat und Jahr",
+      "Pokale, Punkte mit Serienbonus und Wackelkandidaten zum Nachüben",
+      "Backup als Datei – Spielstände auf einen anderen PC mitnehmen",
+      "Komplett offline, kein Konto, keine Werbung, kein Tracking"
     ],
     screenshots: [
+      "img/screenshots/maki-quiz-pc-start.png",
       "img/screenshots/maki-quiz-handy-start.png",
       "img/screenshots/maki-quiz-handy-frage.png",
-      "img/screenshots/maki-quiz-handy-antwort.png"
-    ]
+      "img/screenshots/maki-quiz-handy-antwort.png",
+      "img/screenshots/maki-quiz-handy-ergebnis.png"
+    ],
+    download: {
+      version: "1.0.0",
+      date: "November 2026",
+      requirements: "Windows 10 oder 11 (64 Bit) mit Microsoft Edge (vorinstalliert) oder Google Chrome. Internet wird nicht gebraucht.",
+      files: [
+        {
+          label: "Installieren",
+          hint: "empfohlen",
+          file: "downloads/maki-quiz/MaKi.QUIZ-Setup-1.0.0.exe",
+          size: "2,2 MB",
+          sha256: "2b816abf441ee285ac72b79c38512a1d921b4ca22677a6cec3ac56d88dbd9281",
+          text: "Mit Startmenü-Eintrag und auf Wunsch Desktop-Symbol. Keine Administratorrechte nötig. Entfernen über <b>Einstellungen → Apps</b>."
+        },
+        {
+          label: "Ohne Installation (ZIP)",
+          hint: "z. B. für den USB-Stick",
+          file: "downloads/maki-quiz/MaKi.QUIZ-1.0.0-portable.zip",
+          size: "244 KB",
+          sha256: "742726e67227f237a98ad1671215a8797d344b262c35abf75fe87c134895f49a",
+          text: "Entpacken und <b>MaKi.QUIZ.exe</b> starten. Nichts wird installiert – zum Entfernen einfach den Ordner löschen."
+        }
+      ],
+      steps: [
+        "Datei herunterladen und doppelklicken.",
+        "Falls Windows meldet „Der Computer wurde durch Windows geschützt“: auf <b>Weitere Informationen</b> und dann <b>Trotzdem ausführen</b> klicken. Die Warnung kommt, weil die App (noch) nicht digital signiert ist.",
+        "Beim Setup dem Assistenten folgen – fertig. MaKi.QUIZ findest du danach im Startmenü.",
+        "Schwierigkeit und Thema wählen und auf <b>Runde starten</b> klicken."
+      ]
+    }
   },
   {
     id: "maki-view",
