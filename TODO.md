@@ -89,6 +89,7 @@ Auftrag: `app.dev\251126.todo.claude-code-auftrag-martlsoft-downloads.md`
       Website-Sprachen und Datenschutz-Abschnitt `datenschutz.html#maki-lupe`; `VERSION` 9 / `?v=9`; auf GitHub gepusht
 - [x] **IONOS hochgeladen** (30.11.2026, live geprüft: App-Eintrag, Bilder, Datenschutz)
 - [ ] Datenschutz-Abschnitt gegenlesen
+- [x] 30.11.2026: MaKi.LUPE bei Google Play zur Prüfung eingereicht
 - [ ] Nach Freigabe bei Google Play: `play`-Link eintragen, `status: "play"`, erneut hochladen
 
 ## 5. Später / Ideen
