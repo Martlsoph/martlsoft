@@ -297,8 +297,8 @@ const APPS = [
     icon: "img/apps/maki-volume.png",
     art: "img/art/lautstaerke.svg",
     banner: "img/apps/maki-volume-titel.png",
-    status: "bald",
-    play: "",
+    status: "play",
+    play: "https://play.google.com/store/apps/details?id=de.maki.volume",
     neu: true,
     description:
       "Dein Handy ist selbst auf voller Lautstärke zu leise? MaKi.VOL hebt den Ton über das normale Maximum hinaus an – für Musik, Videos, Hörbücher und Podcasts. Ohne Werbung und ohne Internet.",
@@ -518,8 +518,8 @@ const APPS = [
     category: "Werkzeuge",
     icon: "img/apps/maki-lupe.svg",
     art: "img/art/text.svg",
-    status: "bald",
-    play: "",
+    status: "play",
+    play: "https://play.google.com/store/apps/details?id=de.maki.lupe",
     neu: true,
     description: "MaKi.LUPE macht Kleingedrucktes groß: Beipackzettel, Preisschilder, Typenschilder oder die Speisekarte. Die App ist bewusst einfach, mit großen Knöpfen unten, die man mit dem Daumen erreicht. Das Bild lässt sich einfrieren, in Ruhe lesen und auf Wunsch speichern oder teilen.",
     features: [

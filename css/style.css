@@ -167,7 +167,7 @@ section.block.alt { background: #fff; }
 .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .badge { font-size: .78rem; font-weight: 700; padding: 5px 11px; border-radius: 999px; background: var(--ice); color: var(--blue); }
 .badge.play { background: #e8f5e9; color: #2e7d32; }
-.badge.apk { background: #fff8e1; color: #8d6e00; }
+.badge.apk, .badge.soon { background: #fff8e1; color: #8d6e00; }
 .more { font-weight: 700; color: var(--blue); display: inline-flex; align-items: center; gap: 4px; }
 .more::after { content: "→"; transition: transform .25s; }
 .card:hover .more::after { transform: translateX(5px); }
@@ -298,7 +298,7 @@ a.guide-link:hover { color: var(--bright); text-decoration-color: var(--bright);
 }
 
 /* ---------- Download-Bereich (Windows-Programme) ---------- */
-.badge.win { background: #e3f2fd; color: #0a2a66; }
+.badge.win { background: #e8f5e9; color: #2e7d32; }
 .shots img.wide { height: 360px; border-radius: 16px; border: 1px solid var(--outline); }
 .dl { margin-top: 70px; scroll-margin-top: 90px; }
 .dl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 26px; }

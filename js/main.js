@@ -6,11 +6,11 @@
 
   const status = (s) => ({
     play: { text: T("st_play"), cls: "play" },
-    bald: { text: T("st_bald"), cls: "" },
+    bald: { text: T("st_bald"), cls: "soon" },
     apk: { text: T("st_apk"), cls: "apk" },
     windows: { text: T("st_windows"), cls: "win" },
-    soon: { text: T("st_soon"), cls: "" }
-  }[s] || { text: T("st_bald"), cls: "" });
+    soon: { text: T("st_soon"), cls: "soon" }
+  }[s] || { text: T("st_bald"), cls: "soon" });
   const cat_ = (c) => T("cat_" + c);
 
   /* Kopfzeile: beim Scrollen weiß, Menü auf dem Handy */

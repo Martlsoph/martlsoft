@@ -83,6 +83,12 @@ Auftrag: `app.dev\251126.todo.claude-code-auftrag-martlsoft-downloads.md`
 - [ ] **Etwa Mai 2027:** Anschrift auf Estweg 6, 86872 Scherstetten umstellen (Entscheidung 25.11.2026: bis dahin bleibt Nußbaumstr. 3, Schwabmünchen – passt zu Gewerbe-Anmeldung und D-U-N-S). Dann zusammen ändern: Gewerbe, D&B/D-U-N-S, Google Play, Impressum, Datenschutz, Startseite („Martin aus …“, Fußzeile), MaKi.DELTA-Menü (neue Version bauen)
 - Später (Stufe 2+): Code-Signatur (Zertifikat oder Microsoft Store), kostenlose Lizenz mit E-Mail über Lemon Squeezy/Gumroad/Payhip, R8/Obfuskation bei Android-Release-Builds, Marke „Martlsoft“ beim DPMA
 
+## 4c. Play-Links (30.11.2026)
+
+- [x] MaKi.VOL und MaKi.LUPE: `status: "play"` mit Play-Link; Status-Schildchen grün (verfügbar) / gelb (noch nicht da)
+- [ ] IONOS hochladen und prüfen
+- [ ] MaKi.SOUND (am 30.11. eingereicht): nach Freigabe `play`-Link und `status: "play"`, erneut hochladen
+
 ## 4b. MaKi.LUPE auf der Webseite (30.11.2026)
 
 - [x] 30.11.2026: App-Eintrag `maki-lupe` (Status „bald“) mit Symbol, 4 Screenshots, Texten in allen
@@ -90,7 +96,7 @@ Auftrag: `app.dev\251126.todo.claude-code-auftrag-martlsoft-downloads.md`
 - [x] **IONOS hochgeladen** (30.11.2026, live geprüft: App-Eintrag, Bilder, Datenschutz)
 - [ ] Datenschutz-Abschnitt gegenlesen
 - [x] 30.11.2026: MaKi.LUPE bei Google Play zur Prüfung eingereicht
-- [ ] Nach Freigabe bei Google Play: `play`-Link eintragen, `status: "play"`, erneut hochladen
+- [x] 30.11.2026: freigegeben; `status: "play"` mit Link, Version 10 – **IONOS-Upload offen**
 
 ## 5. Später / Ideen
 
