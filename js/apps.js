@@ -25,6 +25,8 @@
                (img/art/...), darf auch ein Foto (.jpg) sein
    badge       (optional) eigener Text auf der App-Karte statt des Status
    playSoon    (optional) true = zusätzlich „Bald bei Google Play“ (bei status "windows")
+               Ist bei status "windows" zusätzlich "play" gefüllt, erscheint
+               neben dem Download der Knopf zu Google Play.
    privacy     (optional) eigener Satz unter „Auf einen Blick“ statt „Kein Internetzugriff …“
    platformText (optional) eigener Plattform-Satz unter „Auf einen Blick“
    Screenshots mit „-pc-“ im Namen werden breit, mit „-handy-“ hoch angezeigt.
@@ -326,8 +328,8 @@ const APPS = [
     category: "Audio",
     icon: "img/apps/maki-blauklang.svg",
     art: "img/art/musik.svg",
-    status: "bald",
-    play: "",
+    status: "play",
+    play: "https://play.google.com/store/apps/details?id=de.blauklang.player",
     description:
       "MaKi.SOUND spielt die Musik und Videos ab, die auf deinem Handy liegen. Mit Playlists, Wiedergabe im Hintergrund und einer aufgeräumten Oberfläche in Blau. Deine Dateien verlassen dabei nie dein Gerät.",
     features: [
@@ -598,19 +600,18 @@ const APPS = [
     id: "maki-quiz",
     name: "MaKi.QUIZ",
     tagline: "Quiz & Lernen",
-    short: "Über 1.000 Quizfragen von Geschichte bis Physik – leicht, mittel, schwer. Für Windows, bald auch für Android.",
+    short: "Über 1.000 Quizfragen von Geschichte bis Physik – leicht, mittel, schwer. Für Windows und Android.",
     category: "Lernen",
     platform: "windows",
     icon: "img/apps/maki-quiz.svg",
     art: "img/art/aufgaben.svg",
     status: "windows",
-    badge: "Für Windows · bald Android",
-    playSoon: true,
+    badge: "Für Windows · Android",
     privacy: "Kein Konto, kein Tracking – Spielstände bleiben auf deinem Gerät",
-    platformText: "Für Windows 10 und 11 · bald für Android",
-    play: "",
+    platformText: "Für Windows 10 und 11 · für Android",
+    play: "https://play.google.com/store/apps/details?id=de.maki.quiz",
     neu: true,
-    description: "MaKi.QUIZ ist dein Quiz zum Mitlernen: Über 1.000 Fragen aus Geschichte, Geografie, Biologie, Chemie, Physik, Mathematik, Deutsch und Literatur, Kunst und Musik, Sport, Technik sowie Religion und Philosophie – vom leichten Einstieg bis zum Abiturniveau. Eine Runde hat zehn Fragen, du wählst Schwierigkeit und Thema. Mehrere Profile haben jeweils einen eigenen Lernstand, Ranglisten und Pokale sorgen für Ehrgeiz. Fragen, die du falsch beantwortet hast, übst du gezielt als Wackelkandidaten nach. Die App läuft komplett offline, ohne Konto und ohne Werbung. Die Windows-Version kannst du hier kostenlos herunterladen, die Android-Version kommt bald zu Google Play.",
+    description: "MaKi.QUIZ ist dein Quiz zum Mitlernen: Über 1.000 Fragen aus Geschichte, Geografie, Biologie, Chemie, Physik, Mathematik, Deutsch und Literatur, Kunst und Musik, Sport, Technik sowie Religion und Philosophie – vom leichten Einstieg bis zum Abiturniveau. Eine Runde hat zehn Fragen, du wählst Schwierigkeit und Thema. Mehrere Profile haben jeweils einen eigenen Lernstand, Ranglisten und Pokale sorgen für Ehrgeiz. Fragen, die du falsch beantwortet hast, übst du gezielt als Wackelkandidaten nach. Die App läuft komplett offline, ohne Konto und ohne Werbung. Die Windows-Version kannst du hier kostenlos herunterladen, die Android-Version gibt es bei Google Play.",
     features: [
       "Über 1.000 Fragen in 12 Themen, leicht, mittel und schwer",
       "Vier Fragetypen: Multiple Choice, Lückentext, Wahr/Falsch und Eingabe",

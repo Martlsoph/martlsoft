@@ -87,7 +87,7 @@ Auftrag: `app.dev\251126.todo.claude-code-auftrag-martlsoft-downloads.md`
 
 - [x] MaKi.VOL und MaKi.LUPE: `status: "play"` mit Play-Link; Status-Schildchen grün (verfügbar) / gelb (noch nicht da)
 - [x] IONOS hochgeladen und live geprüft (30.11.2026 mittags)
-- [ ] MaKi.SOUND (am 30.11. eingereicht): nach Freigabe `play`-Link und `status: "play"`, erneut hochladen
+- [ ] MaKi.SOUND und MaKi.QUIZ sind bei Google Play online: Links, Texte (alle Sprachen), Google-Play-Knopf bei QUIZ und `VERSION` 11 am 04.12.2026 lokal eingetragen und in der Vorschau geprüft – **noch nicht auf GitHub/IONOS**
 
 ## 4b. MaKi.LUPE auf der Webseite (30.11.2026)
 
