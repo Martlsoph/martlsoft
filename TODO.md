@@ -101,4 +101,4 @@ Auftrag: `app.dev\251126.todo.claude-code-auftrag-martlsoft-downloads.md`
 ## 5. Später / Ideen
 
 - [ ] Pro-Version (Freemium): Grundfunktionen bleiben kostenlos; Plan (Entwurf 04.12.2026) im App-Repo, `MaKi.SOUND/PRO-PLAN.md`.
-- [ ] 04.12.2026: Texte im Abschnitt „Unterstützen“ auf „Grundfunktionen kostenlos“ umgestellt (7 Sprachen, `VERSION` 12) – lokal, **noch nicht gepusht und nicht auf IONOS** (erst mit Martins OK)
+- [x] 04.12.2026: Texte im Abschnitt „Unterstützen“ auf „Grundfunktionen kostenlos“ umgestellt (7 Sprachen, `VERSION` 12) – auf GitHub und IONOS, 141 Dateien live verglichen; Kopie in Drive `saveMartlsoft-Website`
