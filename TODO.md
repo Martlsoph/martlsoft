@@ -45,12 +45,12 @@ Auf jeder App-Seite gibt es einen Bereich „Screenshots“. Wo noch keine Bilde
 ## 2. Google Play
 
 - [ ] **Organisations-Konto statt 12 Tester** (25.11.2026): D-U-N-S beantragt ✅, martlsoft.com bei Google bestätigt ✅, Konto umwandeln (wartet auf D-U-N-S-Nummer) – Anleitung `maki-apps/GOOGLE-PLAY-ORGANISATION.md`
-- [ ] MaKi.VOL: Prüfung durch Google abwarten (eingereicht am 19./20.11., meist 1–3 Tage)
-- [ ] MaKi.SOUND einreichen (`.aab` liegt im Ordner `Veroeffentlichung`)
+- [x] MaKi.VOL bei Google Play veröffentlicht (30.11.2026)
+- [x] MaKi.SOUND bei Google Play veröffentlicht (Seite am 04.12.2026 geprüft)
 - [ ] MaKi.TRANS einreichen – vorher auf dem eigenen Handy testen (Android 15/16)
 - [ ] MaKi.SHOP: `.aab` bauen und einreichen
 - [ ] MaKi.TODO: Upload-Schlüssel anlegen, `.aab` bauen, Store-Eintrag schreiben und einreichen (Details in `MaKi.TODO\TODO.md`)
-- [ ] **Geplant (wenn die erste App bei Google Play ist, ca. Anfang Dezember 2026):** Status-Schildchen auf den App-Karten farbig machen: **grün** = verfügbar (bei Google Play bzw. zum Download), **gelb** = noch nicht da („Bald bei Google Play“, „Erscheint bald“). Erst dann umsetzen, nicht vorher.
+- [x] Status-Schildchen grün (verfügbar) / gelb (noch nicht da) – umgesetzt am 30.11.2026
 - [ ] Sobald eine App im Store ist: Play-Link in `js/apps.js` bei `play` eintragen und `status: "play"` setzen → auf der Website erscheint dann der Knopf „Bei Google Play laden“
 - [ ] Datenschutz-Link im Play Store: `https://martlsoft.com/datenschutz.html#<app-id>`
 
@@ -87,7 +87,7 @@ Auftrag: `app.dev\251126.todo.claude-code-auftrag-martlsoft-downloads.md`
 
 - [x] MaKi.VOL und MaKi.LUPE: `status: "play"` mit Play-Link; Status-Schildchen grün (verfügbar) / gelb (noch nicht da)
 - [x] IONOS hochgeladen und live geprüft (30.11.2026 mittags)
-- [ ] MaKi.SOUND und MaKi.QUIZ sind bei Google Play online: Links, Texte (alle Sprachen), Google-Play-Knopf bei QUIZ und `VERSION` 11 am 04.12.2026 lokal eingetragen und in der Vorschau geprüft – **noch nicht auf GitHub/IONOS**
+- [x] MaKi.SOUND und MaKi.QUIZ bei Google Play: Links, Texte (alle Sprachen), Google-Play-Knopf bei QUIZ, `VERSION` 11 – am 04.12.2026 auf GitHub und IONOS, live geprüft (143 Dateien gleich)
 
 ## 4b. MaKi.LUPE auf der Webseite (30.11.2026)
 
