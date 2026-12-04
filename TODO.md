@@ -100,4 +100,5 @@ Auftrag: `app.dev\251126.todo.claude-code-auftrag-martlsoft-downloads.md`
 
 ## 5. Später / Ideen
 
-- [ ] Pro-Version (Freemium): Basis bleibt kostenlos, neue Extras gegen 1 €/Monat bzw. 10 €/Jahr. Am besten zuerst beim MaKi.TRANS (Übersetzen ohne eigenen Schlüssel). Vorher: Zahlungsprofil in der Play Console, Gewerbe/Steuer klären, Texte und Datenschutz anpassen.
+- [ ] Pro-Version (Freemium): Grundfunktionen bleiben kostenlos; Plan (Entwurf 04.12.2026) im App-Repo, `MaKi.SOUND/PRO-PLAN.md`.
+- [ ] 04.12.2026: Texte im Abschnitt „Unterstützen“ auf „Grundfunktionen kostenlos“ umgestellt (7 Sprachen, `VERSION` 12) – lokal, **noch nicht gepusht und nicht auf IONOS** (erst mit Martins OK)
