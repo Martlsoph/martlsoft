@@ -10,7 +10,7 @@ Object.assign(I18N.ui, {
   verifyText: "Only download {n} here from martlsoft.com. To be sure: enter <code>Get-FileHash filename</code> in PowerShell and compare the result with the checksum above. If they don’t match, please don’t run the file.",
   licence: "Licence", licenceText: "Free for private and professional use. Distribution only via martlsoft.com – see the <a href=\"lizenz.html\">licence terms</a> for details.",
   privacy: "Privacy", imprint: "Legal notice", questions: "Questions",
-  notFound: "App not found", toAll: "To all apps", back: "← All apps", freeDl: "⬇ Free download", getPlay: "▶ Get it on Google Play",
+  notFound: "App not found", toAll: "To all apps", back: "← All apps", freeDl: "⬇ Free download", getPlay: "▶ Get it on Google Play", getMs: "▶ Get it from Microsoft Store",
   notYet: "Not yet on the Play Store", guide: "Guide", shotsSoon: "Screenshots coming soon", about: "About the app", can: "What {n} can do", features: "Features",
   glance: "At a glance", noAds: "No ads", toAI: "Texts are only sent to the AI for translation", noNet: "No internet access, no data collection",
   version: "Version {v} · {d}", forWin: "For Windows 10 and 11", forAndroid: "For Android", longGuide: "Detailed guide", screenshots: "Screenshots", moreApps: "More apps",

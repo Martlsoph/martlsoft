@@ -2,7 +2,7 @@
    die anderen Sprachen liegen in js/lang/<code>.js (Oberfläche und App-Texte) und
    i18n/<code>/<seite>.html (Impressum, Datenschutz, Lizenz). Fehlt ein Text, bleibt er deutsch. */
 (function () {
-  const VERSION = "13"; // nach Textänderungen hochzählen, damit Browser neu laden
+  const VERSION = "14"; // nach Textänderungen hochzählen, damit Browser neu laden
   const LANGS = { de: "Deutsch", en: "English", fr: "Français", es: "Español", it: "Italiano", "pt-BR": "Português (Brasil)", "pt-PT": "Português (Portugal)" };
 
   const DE = {
@@ -17,7 +17,7 @@
     verifyText: "Lade {n} nur hier von martlsoft.com. Wer sichergehen will: In PowerShell <code>Get-FileHash Dateiname</code> eingeben und mit der Prüfsumme oben vergleichen. Stimmt sie nicht überein, die Datei bitte nicht starten.",
     licence: "Lizenz", licenceText: "Kostenlos für private und berufliche Nutzung. Weitergabe nur über martlsoft.com – Details in den <a href=\"lizenz.html\">Lizenzbedingungen</a>.",
     privacy: "Datenschutz", imprint: "Impressum", questions: "Fragen",
-    notFound: "App nicht gefunden", toAll: "Zu allen Apps", back: "← Alle Apps", freeDl: "⬇ Kostenlos herunterladen", getPlay: "▶ Bei Google Play laden",
+    notFound: "App nicht gefunden", toAll: "Zu allen Apps", back: "← Alle Apps", freeDl: "⬇ Kostenlos herunterladen", getPlay: "▶ Bei Google Play laden", getMs: "▶ Im Microsoft Store laden",
     notYet: "Noch nicht im Play Store", guide: "Anleitung", shotsSoon: "Screenshots folgen", about: "Über die App", can: "Das kann {n}", features: "Funktionen",
     glance: "Auf einen Blick", noAds: "Keine Werbung", toAI: "Texte gehen nur zum Übersetzen an die KI", noNet: "Kein Internetzugriff, keine Datensammlung",
     version: "Version {v} · {d}", forWin: "Für Windows 10 und 11", forAndroid: "Für Android", longGuide: "Ausführliche Anleitung", screenshots: "Screenshots", moreApps: "Weitere Apps",

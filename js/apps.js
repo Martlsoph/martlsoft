@@ -24,6 +24,7 @@
    art         Bild oben auf der Karte und Hintergrund der App-Seite
                (img/art/...), darf auch ein Foto (.jpg) sein
    badge       (optional) eigener Text auf der App-Karte statt des Status
+   msstore     (optional) Link in den Microsoft Store (Knopf „Im Microsoft Store laden“)
    playSoon    (optional) true = zusätzlich „Bald bei Google Play“ (bei status "windows")
                Ist bei status "windows" zusätzlich "play" gefüllt, erscheint
                neben dem Download der Knopf zu Google Play.
@@ -47,6 +48,7 @@ const APPS = [
     playSoon: true,
     privacy: "Kein Konto, kein Tracking – deine Orte bleiben bei dir",
     platformText: "Für Windows 10 und 11 · bald für Android",
+    msstore: "https://apps.microsoft.com/detail/9N6ZWWQ0552H",
     play: "",
     neu: true,
     description:
@@ -266,6 +268,8 @@ const APPS = [
     category: "Werkzeuge",
     icon: "img/apps/maki-text.svg",
     art: "img/art/text.svg",
+    msstore: "https://apps.microsoft.com/detail/9MWRBTHNVFLW",
+    badge: "Windows im Microsoft Store · bald Android",
     status: "bald",
     play: "",
     description:

@@ -10,7 +10,7 @@ Object.assign(I18N.ui, {
   verifyText: "Descarga {n} solo aquí, en martlsoft.com. Para asegurarte: escribe <code>Get-FileHash nombre-del-archivo</code> en PowerShell y compáralo con la suma de arriba. Si no coinciden, no ejecutes el archivo.",
   licence: "Licencia", licenceText: "Gratis para uso privado y profesional. Distribución solo a través de martlsoft.com – detalles en las <a href=\"lizenz.html\">condiciones de licencia</a>.",
   privacy: "Privacidad", imprint: "Aviso legal", questions: "Preguntas",
-  notFound: "App no encontrada", toAll: "Ver todas las apps", back: "← Todas las apps", freeDl: "⬇ Descargar gratis", getPlay: "▶ Descargar en Google Play",
+  notFound: "App no encontrada", toAll: "Ver todas las apps", back: "← Todas las apps", freeDl: "⬇ Descargar gratis", getPlay: "▶ Descargar en Google Play", getMs: "▶ Descargar en Microsoft Store",
   notYet: "Aún no está en Play Store", guide: "Guía", shotsSoon: "Capturas próximamente", about: "Sobre la app", can: "Lo que hace {n}", features: "Funciones",
   glance: "De un vistazo", noAds: "Sin anuncios", toAI: "Los textos solo se envían a la IA para traducirlos", noNet: "Sin acceso a internet, sin recopilar datos",
   version: "Versión {v} · {d}", forWin: "Para Windows 10 y 11", forAndroid: "Para Android", longGuide: "Guía detallada", screenshots: "Capturas de pantalla", moreApps: "Más apps",

@@ -176,12 +176,14 @@
       const androidBtn = a.status !== "windows" ? ""
         : a.play ? `<a class="btn btn-light" href="${esc(a.play)}" target="_blank" rel="noopener">${esc(T("getPlay"))}</a>`
         : a.playSoon ? `<span class="btn btn-light" aria-disabled="true">${esc(T("st_bald"))}</span>` : "";
+      // Windows-Version im Microsoft Store
+      const msBtn = a.msstore ? `<a class="btn btn-light" href="${esc(a.msstore)}" target="_blank" rel="noopener">${esc(T("getMs"))}</a>` : "";
       $("#appHero").innerHTML = `
         <a class="crumb" href="index.html#apps">${esc(T("back"))}</a>
         <div class="app-hero">
           <img src="${esc(a.icon)}" alt="${esc(T("symbol", { n: a.name }))}">
           <div><h1>${esc(a.name)}</h1><div class="tag">${esc(a.tagline)} · ${esc(cat_(a.category))}</div>
-          <div class="btns">${playBtn}${androidBtn}${a.guide ? `<a class="btn btn-lemon" href="#anleitung">📖 ${esc(a.guide.button || T("guide"))}</a>` : ""}<a class="btn btn-ghost" href="datenschutz.html#${esc(a.id)}">${esc(T("privacy"))}</a></div></div>
+          <div class="btns">${playBtn}${androidBtn}${msBtn}${a.guide ? `<a class="btn btn-lemon" href="#anleitung">📖 ${esc(a.guide.button || T("guide"))}</a>` : ""}<a class="btn btn-ghost" href="datenschutz.html#${esc(a.id)}">${esc(T("privacy"))}</a></div></div>
         </div>`;
 
       const shots = (a.screenshots || []).length
