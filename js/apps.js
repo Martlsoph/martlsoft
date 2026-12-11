@@ -235,7 +235,27 @@ const APPS = [
     category: "Werkzeuge",
     icon: "img/apps/maki-files.svg",
     art: "img/art/dateien.svg",
-    status: "bald",
+    status: "apk",
+    download: {
+      version: "1.2",
+      date: "Dezember 2026",
+      requirements: "Android 10 oder neuer. Kein Internet nötig.",
+      files: [
+        {
+          label: "Android-App (APK)",
+          hint: "kostenlos",
+          file: "downloads/maki-files/MaKi.FILES-1.2.apk",
+          size: "2,6 MB",
+          sha256: "f394a0ae9f56532bb43f85d30dd547aa89d3199675ae8756e3285f2171fdacff",
+          text: "Direkt auf dem Handy herunterladen und öffnen."
+        }
+      ],
+      steps: [
+        "Die Datei auf dem Handy herunterladen und in den Downloads antippen.",
+        "Fragt Android nach „Unbekannte Apps installieren“: für den Browser bzw. die Dateien-App <b>Zulassen</b> wählen.",
+        "<b>Installieren</b> tippen. MaKi.FILES fragt beim ersten Start nach dem Zugriff auf alle Dateien – das braucht ein Dateimanager."
+      ]
+    },
     play: "",
     neu: true,
     description:
