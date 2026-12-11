@@ -1,6 +1,6 @@
 {
     "hinweis":  "Aktuelle Versionen der Martlsoft-Windows-Programme. Wird von Pruefsummen-erstellen.ps1 erzeugt - nicht von Hand aendern.",
-    "erstellt":  "2026-11-30",
+    "erstellt":  "2026-12-11",
     "apps":  {
                  "maki-delta":  {
                                     "name":  "MaKi.DELTA",
@@ -17,6 +17,19 @@
                                                                 "datei":  "MaKi.DELTA-1.1-portable.zip",
                                                                 "groesse":  851910,
                                                                 "sha256":  "8d11ec07c6d6e4a543d7060fe91f222734decb373a0fb9cb80b39b866bd02a71"
+                                                            }
+                                                }
+                                },
+                 "maki-files":  {
+                                    "name":  "MaKi.FILES",
+                                    "version":  "1.2",
+                                    "datum":  "2026-12-11",
+                                    "seite":  "https://martlsoft.com/app.html?id=maki-files#download",
+                                    "dateien":  {
+                                                    "apk":  {
+                                                                "datei":  "MaKi.FILES-1.2.apk",
+                                                                "groesse":  2718020,
+                                                                "sha256":  "f394a0ae9f56532bb43f85d30dd547aa89d3199675ae8756e3285f2171fdacff"
                                                             }
                                                 }
                                 },

@@ -167,7 +167,7 @@
         hero.insertAdjacentHTML("afterbegin", `<img class="hero-bg" src="${esc(a.art)}" alt="">`);
       }
       const st = status(a.status);
-      const playBtn = a.status === "windows" && a.download
+      const playBtn = (a.status === "windows" || a.status === "apk") && a.download
         ? `<a class="btn btn-lemon" href="#download">${esc(T("freeDl"))}</a>`
         : a.status === "play" && a.play
         ? `<a class="btn btn-lemon" href="${esc(a.play)}" target="_blank" rel="noopener">${esc(T("getPlay"))}</a>`

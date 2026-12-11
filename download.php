@@ -56,7 +56,9 @@ if ($datei !== '') {
         ms_zur_app_seite($app); // alte Version oder SHA256.txt → zur aktuellen Download-Seite
     }
 } else {
-    $typ = $typ === '' ? 'setup' : $typ;
+    if ($typ === '') { // Standard: Setup (Windows), sonst das einzige Paket (z. B. apk bei Android-Apps)
+        $typ = isset($eintrag['dateien']['setup']) ? 'setup' : (string)array_key_first($eintrag['dateien']);
+    }
     if (!preg_match('/^[a-z]{1,10}$/', $typ) || !isset($eintrag['dateien'][$typ])) {
         ms_nicht_gefunden();
     }
@@ -81,8 +83,8 @@ if ($methode === 'GET' && ($range === '' || preg_match('/^bytes=0-/', $range)) &
 while (ob_get_level() > 0) {
     ob_end_clean();
 }
-$istZip = substr($name, -4) === '.zip';
-header('Content-Type: ' . ($istZip ? 'application/zip' : 'application/octet-stream'));
+$endung = strtolower(substr($name, -4));
+header('Content-Type: ' . ($endung === '.zip' ? 'application/zip' : ($endung === '.apk' ? 'application/vnd.android.package-archive' : 'application/octet-stream')));
 header('Content-Disposition: attachment; filename="' . $name . '"');
 header('Content-Length: ' . (string)filesize($pfad));
 header('X-Content-Type-Options: nosniff');
