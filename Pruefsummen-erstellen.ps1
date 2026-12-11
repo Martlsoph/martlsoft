@@ -30,10 +30,19 @@ foreach ($ordner in Get-ChildItem $dl -Directory | Sort-Object Name) {
   $setups = foreach ($f in Get-ChildItem $ordner.FullName -File) {
     if ($f.Name -match '^(.+)-Setup-(\d+(?:\.\d+)*)\.exe$') { [pscustomobject]@{ Datei = $f; Name = $Matches[1]; Version = $Matches[2] } }
   }
-  if (-not $setups) { $warnungen += "In downloads\$id liegt kein <Name>-Setup-<Version>.exe."; continue }
-  $neu = $setups | Sort-Object { ConvertTo-Version $_.Version } -Descending | Select-Object -First 1
+  # Android-Apps zum Herunterladen: <Name>-<Version>.apk (Paket "apk")
+  $apks = foreach ($f in Get-ChildItem $ordner.FullName -File) {
+    if ($f.Name -match '^(.+)-(\d+(?:\.\d+)*)\.apk$') { [pscustomobject]@{ Datei = $f; Name = $Matches[1]; Version = $Matches[2] } }
+  }
+  if (-not $setups -and -not $apks) { $warnungen += "In downloads\$id liegt kein <Name>-Setup-<Version>.exe bzw. <Name>-<Version>.apk."; continue }
+  if ($setups) {
+    $neu = $setups | Sort-Object { ConvertTo-Version $_.Version } -Descending | Select-Object -First 1
+    $dateien = [ordered]@{ setup = $neu.Datei }
+  } else {
+    $neu = $apks | Sort-Object { ConvertTo-Version $_.Version } -Descending | Select-Object -First 1
+    $dateien = [ordered]@{ apk = $neu.Datei }
+  }
   $name = $neu.Name; $ver = $neu.Version
-  $dateien = [ordered]@{ setup = $neu.Datei }
   $zip = Join-Path $ordner.FullName "$name-$ver-portable.zip"
   if (Test-Path -LiteralPath $zip) { $dateien.zip = Get-Item -LiteralPath $zip }
 
@@ -74,6 +83,7 @@ foreach ($ordner in Get-ChildItem $dl -Directory | Sort-Object Name) {
   $block = [regex]::Replace($block, '(download:\s*\{[^}]*?date:\s*")[^"]*(")', ('${1}' + $de.DateTimeFormat.GetMonthName($datum.Month) + ' ' + $datum.Year + '${2}'))
   $block = [regex]::Replace($block, "downloads/$id/$n-Setup-[\d.]+\.exe", "downloads/$id/$name-Setup-$ver.exe")
   $block = [regex]::Replace($block, "downloads/$id/$n-[\d.]+-portable\.zip", "downloads/$id/$name-$ver-portable.zip")
+  $block = [regex]::Replace($block, "downloads/$id/$n-[\d.]+\.apk", "downloads/$id/$name-$ver.apk")
   foreach ($typ in $eintraege.Keys) {
     $e = $eintraege[$typ]
     $muster = '(file:\s*"downloads/' + $id + '/' + [regex]::Escape($e.datei) + '",\s*size:\s*")[^"]*(",\s*sha256:\s*")[0-9a-fA-F]*(")'
