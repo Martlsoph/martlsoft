@@ -60,7 +60,7 @@ const APPS = [
       "Mehrere Orte als Zuhause, Hotel/Unterwegs, Urlaub oder Sonstiger Ort",
       "Suche nach Ortsname oder Postleitzahl – oder einfach den aktuellen Standort nehmen",
       "Ortszeit mit Zeitzone (z. B. MEZ) für jeden Ort",
-      "Deutsch, Englisch, Spanisch, Französisch und Italienisch, hell und dunkel",
+      "Deutsch, Englisch, Spanisch und Französisch, hell und dunkel",
       "°C oder °F, km/h, m/s, mph oder Knoten",
       "Kein Konto, keine Werbung, kein Tracking"
     ],
@@ -73,24 +73,24 @@ const APPS = [
       "img/screenshots/maki-weather-pc-2-santo-domingo-dunkel.png"
     ],
     download: {
-      version: "1.0.12",
-      date: "November 2026",
+      version: "1.0.13",
+      date: "Dezember 2026",
       requirements: "Windows 10 oder 11 (64 Bit) mit Microsoft Edge (vorinstalliert) oder Google Chrome und eine Internetverbindung (für Wetter, Radar und Karte)",
       files: [
         {
           label: "Installieren",
           hint: "empfohlen",
-          file: "downloads/maki-weather/MaKi.WEATHER-Setup-1.0.12.exe",
+          file: "downloads/maki-weather/MaKi.WEATHER-Setup-1.0.13.exe",
           size: "2,1 MB",
-          sha256: "cf5e3db3a0237508367643c0267d09a96b8bc8e4fb7b6c10d0dbe936dde6c574",
+          sha256: "89f767a598e7dad2145955a2328eab981ac28b94b33db50a721755a6f4655c6c",
           text: "Mit Startmenü-Eintrag und auf Wunsch Desktop-Symbol. Keine Administratorrechte nötig. Entfernen über <b>Einstellungen → Apps</b>."
         },
         {
           label: "Ohne Installation (ZIP)",
           hint: "z. B. für den USB-Stick",
-          file: "downloads/maki-weather/MaKi.WEATHER-1.0.12-portable.zip",
-          size: "176 KB",
-          sha256: "d7f4e967ff21276adaefe8cab670a10b3a38ee92f610740bce41ed08ab65bf56",
+          file: "downloads/maki-weather/MaKi.WEATHER-1.0.13-portable.zip",
+          size: "175 KB",
+          sha256: "bc7536b8523172c95c937ea401993bbad24428e13778ce6e6d10546bf8060937",
           text: "Entpacken und <b>MaKi.WEATHER.exe</b> starten. Nichts wird installiert – zum Entfernen einfach den Ordner löschen."
         }
       ],
@@ -133,7 +133,7 @@ const APPS = [
     ],
     download: {
       version: "1.1",
-      date: "November 2026",
+      date: "Dezember 2026",
       requirements: "Windows 10 oder 11 (64 Bit) mit Microsoft Edge (vorinstalliert) oder Google Chrome",
       files: [
         {
@@ -497,7 +497,7 @@ const APPS = [
       "Wischen: links ins Archiv, rechts „Lesenswert“ – mit Rückgängig",
       "Suche über alle Artikel und „Mehr zum Thema“ aus anderen Quellen",
       "Offline lesen und Quellen als Datei sichern oder übertragen",
-      "Deutsch, Englisch, Spanisch, Französisch und Italienisch"
+      "Deutsch, Englisch, Spanisch und Französisch"
     ],
     screenshots: [
       "img/screenshots/maki-news-feed.png",
@@ -554,7 +554,7 @@ const APPS = [
       "Standbild: weiter vergrößern, verschieben, speichern oder teilen",
       "Kontrast: Normal, Invertiert oder Gelb auf Schwarz",
       "Merkt sich Zoomstufe und Kontrast",
-      "Deutsch, Englisch, Spanisch (auch dominikanisch), Französisch, Italienisch und Portugiesisch (Brasilien und Portugal)",
+      "Deutsch, Englisch, Spanisch (auch dominikanisch), Französisch und Portugiesisch (Brasilien und Portugal)",
       "Nur die Kamera-Berechtigung – kein Internet, keine Werbung, kein Konto"
     ],
     screenshots: [
@@ -585,7 +585,7 @@ const APPS = [
       "Links zu Live-Tickern und Tabellen",
       "Wett-Werbung per Schalter ausblenden",
       "Lesemodus, Suche, Wischen ins Archiv und offline lesen",
-      "Deutsch, Englisch, Spanisch (auch dominikanisch), Französisch und Italienisch"
+      "Deutsch, Englisch, Spanisch (auch dominikanisch) und Französisch"
     ],
     screenshots: [
       "img/screenshots/maki-sport-feed.png",
@@ -653,24 +653,24 @@ const APPS = [
       "img/screenshots/maki-quiz-handy-ergebnis.png"
     ],
     download: {
-      version: "1.0.0",
-      date: "November 2026",
+      version: "1.1.0",
+      date: "Dezember 2026",
       requirements: "Windows 10 oder 11 (64 Bit) mit Microsoft Edge (vorinstalliert) oder Google Chrome. Internet wird nicht gebraucht.",
       files: [
         {
           label: "Installieren",
           hint: "empfohlen",
-          file: "downloads/maki-quiz/MaKi.QUIZ-Setup-1.0.0.exe",
+          file: "downloads/maki-quiz/MaKi.QUIZ-Setup-1.1.0.exe",
           size: "2,2 MB",
-          sha256: "2b816abf441ee285ac72b79c38512a1d921b4ca22677a6cec3ac56d88dbd9281",
+          sha256: "88c18b57073d48246f2f1ee5d3304475eaccba80303a8496b9c740851b675e26",
           text: "Mit Startmenü-Eintrag und auf Wunsch Desktop-Symbol. Keine Administratorrechte nötig. Entfernen über <b>Einstellungen → Apps</b>."
         },
         {
           label: "Ohne Installation (ZIP)",
           hint: "z. B. für den USB-Stick",
-          file: "downloads/maki-quiz/MaKi.QUIZ-1.0.0-portable.zip",
-          size: "244 KB",
-          sha256: "742726e67227f237a98ad1671215a8797d344b262c35abf75fe87c134895f49a",
+          file: "downloads/maki-quiz/MaKi.QUIZ-1.1.0-portable.zip",
+          size: "248 KB",
+          sha256: "e71239820a7d91252eb34e8e44a1d3df24365f8ae25e9caa3a674158a5f239cb",
           text: "Entpacken und <b>MaKi.QUIZ.exe</b> starten. Nichts wird installiert – zum Entfernen einfach den Ordner löschen."
         }
       ],

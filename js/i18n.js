@@ -2,8 +2,8 @@
    die anderen Sprachen liegen in js/lang/<code>.js (Oberfläche und App-Texte) und
    i18n/<code>/<seite>.html (Impressum, Datenschutz, Lizenz). Fehlt ein Text, bleibt er deutsch. */
 (function () {
-  const VERSION = "14"; // nach Textänderungen hochzählen, damit Browser neu laden
-  const LANGS = { de: "Deutsch", en: "English", fr: "Français", es: "Español", it: "Italiano", "pt-BR": "Português (Brasil)", "pt-PT": "Português (Portugal)" };
+  const VERSION = "15"; // nach Textänderungen hochzählen, damit Browser neu laden
+  const LANGS = { de: "Deutsch", en: "English", fr: "Français", es: "Español", "pt-BR": "Português (Brasil)", "pt-PT": "Português (Portugal)" };
 
   const DE = {
     st_play: "Bei Google Play", st_bald: "Bald bei Google Play", st_apk: "Als Android-App", st_windows: "Für Windows · Download", st_soon: "Bald verfügbar",

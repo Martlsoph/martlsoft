@@ -1,11 +1,11 @@
 {
     "hinweis":  "Aktuelle Versionen der Martlsoft-Windows-Programme. Wird von Pruefsummen-erstellen.ps1 erzeugt - nicht von Hand aendern.",
-    "erstellt":  "2026-12-11",
+    "erstellt":  "2026-12-13",
     "apps":  {
                  "maki-delta":  {
                                     "name":  "MaKi.DELTA",
                                     "version":  "1.1",
-                                    "datum":  "2026-11-25",
+                                    "datum":  "2026-12-13",
                                     "seite":  "https://martlsoft.com/app.html?id=maki-delta#download",
                                     "dateien":  {
                                                     "setup":  {
@@ -23,7 +23,7 @@
                  "maki-files":  {
                                     "name":  "MaKi.FILES",
                                     "version":  "1.2",
-                                    "datum":  "2026-12-11",
+                                    "datum":  "2026-12-13",
                                     "seite":  "https://martlsoft.com/app.html?id=maki-files#download",
                                     "dateien":  {
                                                     "apk":  {
@@ -35,37 +35,37 @@
                                 },
                  "maki-quiz":  {
                                    "name":  "MaKi.QUIZ",
-                                   "version":  "1.0.0",
-                                   "datum":  "2026-11-30",
+                                   "version":  "1.1.0",
+                                   "datum":  "2026-12-13",
                                    "seite":  "https://martlsoft.com/app.html?id=maki-quiz#download",
                                    "dateien":  {
                                                    "setup":  {
-                                                                 "datei":  "MaKi.QUIZ-Setup-1.0.0.exe",
-                                                                 "groesse":  2309618,
-                                                                 "sha256":  "2b816abf441ee285ac72b79c38512a1d921b4ca22677a6cec3ac56d88dbd9281"
+                                                                 "datei":  "MaKi.QUIZ-Setup-1.1.0.exe",
+                                                                 "groesse":  2313390,
+                                                                 "sha256":  "88c18b57073d48246f2f1ee5d3304475eaccba80303a8496b9c740851b675e26"
                                                              },
                                                    "zip":  {
-                                                               "datei":  "MaKi.QUIZ-1.0.0-portable.zip",
-                                                               "groesse":  249790,
-                                                               "sha256":  "742726e67227f237a98ad1671215a8797d344b262c35abf75fe87c134895f49a"
+                                                               "datei":  "MaKi.QUIZ-1.1.0-portable.zip",
+                                                               "groesse":  254220,
+                                                               "sha256":  "e71239820a7d91252eb34e8e44a1d3df24365f8ae25e9caa3a674158a5f239cb"
                                                            }
                                                }
                                },
                  "maki-weather":  {
                                       "name":  "MaKi.WEATHER",
-                                      "version":  "1.0.12",
-                                      "datum":  "2026-11-25",
+                                      "version":  "1.0.13",
+                                      "datum":  "2026-12-13",
                                       "seite":  "https://martlsoft.com/app.html?id=maki-weather#download",
                                       "dateien":  {
                                                       "setup":  {
-                                                                    "datei":  "MaKi.WEATHER-Setup-1.0.12.exe",
-                                                                    "groesse":  2220302,
-                                                                    "sha256":  "cf5e3db3a0237508367643c0267d09a96b8bc8e4fb7b6c10d0dbe936dde6c574"
+                                                                    "datei":  "MaKi.WEATHER-Setup-1.0.13.exe",
+                                                                    "groesse":  2219819,
+                                                                    "sha256":  "89f767a598e7dad2145955a2328eab981ac28b94b33db50a721755a6f4655c6c"
                                                                 },
                                                       "zip":  {
-                                                                  "datei":  "MaKi.WEATHER-1.0.12-portable.zip",
-                                                                  "groesse":  179998,
-                                                                  "sha256":  "d7f4e967ff21276adaefe8cab670a10b3a38ee92f610740bce41ed08ab65bf56"
+                                                                  "datei":  "MaKi.WEATHER-1.0.13-portable.zip",
+                                                                  "groesse":  179588,
+                                                                  "sha256":  "bc7536b8523172c95c937ea401993bbad24428e13778ce6e6d10546bf8060937"
                                                               }
                                                   }
                                   }
