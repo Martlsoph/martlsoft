@@ -59,7 +59,6 @@ html { scroll-behavior: auto; }
   .thg-abschluss p { max-width: 720px; }
 }
 
-/* Entwurf: kurzer Hinweis am Button, ausführlich unten */
+/* Kurzer Werbehinweis am Button */
 .thg-abschluss a.thg-knopf { margin-top: 0; }
 .thg-seite .thg-abschluss .thg-hinweis { font-size: 15px; margin: 18px 0 10px; }
-.thg-fuss .thg-werbung { flex-basis: 100%; font-size: 15px; line-height: 1.5; margin: 0 0 6px; }
