@@ -1,0 +1,60 @@
+/* THG-Landingpage, wird nach /css/style.css geladen */
+html { scroll-behavior: auto; }
+.thg-seite { background: #fff; color: #0A2342; font-size: 18px; }
+.thg-seite [id] { scroll-margin-top: 16px; }
+.thg-schmal { max-width: 1040px; }
+.thg-seite h1, .thg-seite h2 { color: #0A2342; }
+.thg-seite h2 { font-size: 1.45rem; }
+.thg-seite a { color: #0A2342; text-decoration: underline; }
+
+.thg-kopf { border-bottom: 4px solid #FFB401; background: #0A2342; padding: 14px 0; }
+.thg-seite .thg-kopf .brand { display: inline-flex; min-height: 48px; color: #fff; text-decoration: none; }
+
+.thg-hero { padding: 36px 0 28px; }
+.thg-hero-raster { display: grid; gap: 30px; align-items: center; }
+.thg-hero h1 { font-size: clamp(2rem, 6vw, 3.2rem); font-weight: 850; }
+.thg-zs { white-space: nowrap; }
+.thg-marke { white-space: nowrap; background: linear-gradient(transparent 62%, #FFB401 62%, #FFB401 94%, transparent 94%); }
+.thg-vorspann { font-size: 1.2rem; }
+.thg-auto { width: 100%; max-width: 440px; height: auto; justify-self: center; }
+
+.thg-seite a.thg-knopf { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 12px 24px; border-radius: 999px; background: #FFB401; color: #0A2342; font-weight: 800; text-decoration: none; text-align: center; line-height: 1.3; }
+.thg-seite a.thg-knopf:focus-visible { outline: 3px solid #0A2342; outline-offset: 3px; }
+.thg-seite .thg-abschluss a.thg-knopf:focus-visible { outline-color: #fff; }
+
+.thg-abschnitt { padding: 20px 0; }
+.thg-karten { display: grid; gap: 20px; }
+.thg-karte { background: #F4F8FD; border-radius: 20px; border-top: 6px solid #FFB401; padding: 24px; }
+.thg-karte svg { display: block; width: 52px; height: 52px; margin-bottom: 16px; }
+.thg-karte p { margin: 0; }
+
+.thg-infos { padding-top: 14px; padding-bottom: 14px; }
+.thg-infos section { padding: 22px 0; border-bottom: 1px solid #d3e0f3; }
+.thg-infos section:last-child { border-bottom: 0; }
+.thg-infos p { margin: 0 0 .5em; }
+.thg-seite .thg-infos a { display: inline-flex; align-items: center; min-height: 48px; }
+.thg-klein { font-size: 17px; }
+
+.thg-abschluss { background: #0A2342; color: #fff; border-radius: 24px; padding: 30px 22px; }
+.thg-seite .thg-abschluss h2 { color: #FFB401; font-size: 1.9rem; }
+.thg-abschluss a.thg-knopf { margin: 24px 0; }
+.thg-abschluss p:last-child { margin-bottom: 0; }
+
+.thg-kontakt { padding: 34px 0; text-align: center; }
+.thg-kontakt p { margin: 0; }
+.thg-seite .thg-kontakt a { display: inline-flex; align-items: center; min-height: 48px; font-weight: 700; }
+
+.thg-fuss { background: #0A2342; color: #fff; padding: 20px 0 28px; font-size: 17px; }
+.thg-fuss .wrap { display: flex; flex-wrap: wrap; align-items: center; column-gap: 24px; }
+.thg-seite .thg-fuss a { display: inline-flex; align-items: center; min-height: 48px; color: #fff; }
+.thg-fuss span { flex-basis: 100%; }
+
+@media (min-width: 800px) {
+  .thg-hero { padding: 64px 0 44px; }
+  .thg-hero-raster { grid-template-columns: 1.15fr .85fr; }
+  .thg-seite .thg-hero a.thg-knopf { display: inline-flex; padding: 12px 36px; }
+  .thg-karten { grid-template-columns: repeat(3, 1fr); }
+  .thg-abschluss { padding: 46px; }
+  .thg-seite .thg-abschluss a.thg-knopf { display: inline-flex; padding: 12px 36px; }
+  .thg-abschluss p { max-width: 720px; }
+}
