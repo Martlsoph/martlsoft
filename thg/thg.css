@@ -38,7 +38,7 @@ html { scroll-behavior: auto; }
 
 .thg-abschluss { background: #0A2342; color: #fff; border-radius: 24px; padding: 30px 22px; }
 .thg-seite .thg-abschluss h2 { color: #FFB401; font-size: 1.9rem; }
-.thg-abschluss a.thg-knopf { margin: 24px 0; }
+.thg-abschluss a.thg-knopf { margin-top: 24px; }
 .thg-abschluss p:last-child { margin-bottom: 0; }
 
 .thg-kontakt { padding: 34px 0; text-align: center; }
@@ -60,9 +60,9 @@ html { scroll-behavior: auto; }
   .thg-abschluss p { max-width: 720px; }
 }
 
-/* Kurzer Werbehinweis am Button */
-.thg-abschluss a.thg-knopf { margin-top: 0; }
-.thg-seite .thg-hinweis { font-size: 15px; margin: 18px 0 10px; }
+/* Kurzer Werbehinweis unter dem Button */
+.thg-seite .thg-hinweis { font-size: 13px; line-height: 1.45; margin: 8px 0 0; }
+.thg-seite .thg-abschluss .thg-hinweis { margin-bottom: 24px; }
 .thg-seite .thg-hero a.thg-knopf:focus-visible { outline-color: #0A2342; }
 
 /* "So funktioniert es" direkt ueber den Karten */
