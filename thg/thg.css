@@ -15,6 +15,7 @@ html { scroll-behavior: auto; }
 .thg-hero h1 { font-size: clamp(2rem, 6vw, 3.2rem); font-weight: 850; }
 .thg-zs { white-space: nowrap; }
 .thg-marke { white-space: nowrap; background: linear-gradient(transparent 62%, #FFB401 62%, #FFB401 94%, transparent 94%); }
+.thg-erklaerung { font-weight: 700; }
 .thg-vorspann { font-size: 1.2rem; }
 .thg-auto { width: 100%; max-width: 440px; height: auto; justify-self: center; }
 
