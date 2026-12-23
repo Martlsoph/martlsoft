@@ -67,4 +67,4 @@ html { scroll-behavior: auto; }
 
 /* "So funktioniert es" direkt ueber den Karten */
 .thg-weiter { text-align: center; margin: 0 auto 22px; }
-.thg-seite a.thg-knopf-rand { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 10px 30px; border: 2px solid #0A2342; border-radius: 999px; font-weight: 800; text-decoration: none; }
+.thg-knopf-rand { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 10px 30px; border: 2px solid #0A2342; border-radius: 999px; font-weight: 800; text-decoration: none; }
