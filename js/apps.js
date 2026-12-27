@@ -112,6 +112,7 @@ const APPS = [
     icon: "img/apps/maki-delta.png",
     art: "img/art/vergleich.svg",
     status: "windows",
+    msstore: "https://apps.microsoft.com/detail/9MV5MQB9TKCC",
     play: "",
     neu: true,
     description:
@@ -256,6 +257,7 @@ const APPS = [
         "<b>Installieren</b> tippen. MaKi.FILES fragt beim ersten Start nach dem Zugriff auf alle Dateien – das braucht ein Dateimanager."
       ]
     },
+    msstore: "https://apps.microsoft.com/detail/9MTPJ9R9K65G",
     play: "",
     neu: true,
     description:
@@ -379,8 +381,8 @@ const APPS = [
     category: "Kommunikation",
     icon: "img/apps/maki-translator.svg",
     art: "img/art/reise.svg",
-    status: "bald",
-    play: "",
+    status: "play",
+    play: "https://play.google.com/store/apps/details?id=app.makitranslator",
     description:
       "MaKi.TRANS übersetzt deine Nachrichten in dominikanisches Spanisch, Englisch, Französisch, Russisch und Tschechisch – so locker formuliert, wie man im Chat schreibt. Du tippst oder sprichst einfach auf Deutsch. Die fertige Übersetzung schickst du mit einem Tipp an WhatsApp oder über <b>Teilen …</b> an Messenger, Instagram, LinkedIn, Telegram oder per SMS. Antworten aus WhatsApp teilst du direkt an die App und liest sie auf Deutsch. Die Übersetzung erledigt die <a class=\"guide-link\" href=\"#anleitung\">KI Claude von Anthropic mit deinem eigenen Schlüssel</a>.",
     features: [

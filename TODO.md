@@ -47,7 +47,7 @@ Auf jeder App-Seite gibt es einen Bereich „Screenshots“. Wo noch keine Bilde
 - [ ] **Organisations-Konto statt 12 Tester** (25.11.2026): D-U-N-S beantragt ✅, martlsoft.com bei Google bestätigt ✅, Konto umwandeln (wartet auf D-U-N-S-Nummer) – Anleitung `maki-apps/GOOGLE-PLAY-ORGANISATION.md`
 - [x] MaKi.VOL bei Google Play veröffentlicht (30.11.2026)
 - [x] MaKi.SOUND bei Google Play veröffentlicht (Seite am 04.12.2026 geprüft)
-- [ ] MaKi.TRANS einreichen – vorher auf dem eigenen Handy testen (Android 15/16)
+- [x] MaKi.TRANS bei Google Play veröffentlicht (Seite am 27.12.2026 geprüft)
 - [ ] MaKi.SHOP: `.aab` bauen und einreichen
 - [ ] MaKi.TODO: Upload-Schlüssel anlegen, `.aab` bauen, Store-Eintrag schreiben und einreichen (Details in `MaKi.TODO\TODO.md`)
 - [x] Status-Schildchen grün (verfügbar) / gelb (noch nicht da) – umgesetzt am 30.11.2026
