@@ -37,43 +37,21 @@
   /* ---------- Startseite ---------- */
   const grid = $("#appGrid");
   if (grid) {
-    // Handy im Hero mit allen App-Symbolen
-    const home = $("#homeIcons");
-    if (home) {
-      const icons = APPS.slice(0, 11).map((a) => `<a href="app.html?id=${esc(a.id)}"><img src="${esc(a.icon)}" alt="">${esc(a.name.replace(/^MaKi-|^Maki-/, ""))}</a>`);
-      icons.push(`<a href="#apps"><span class="ph">+</span>${esc(T("soonMore"))}</a>`);
-      home.innerHTML = icons.join("");
-    }
-    const clock = $("#clock"), date = $("#date");
-    const tick = () => {
-      const d = new Date();
-      if (clock) clock.textContent = d.toLocaleTimeString(I18N.lang, { hour: "2-digit", minute: "2-digit" });
-      if (date) date.textContent = d.toLocaleDateString(I18N.lang, { weekday: "long", day: "numeric", month: "long" });
-    };
-    tick(); setInterval(tick, 10000);
+    // Große App ganz oben: hier die id aus apps.js eintragen (braucht status "play" mit Link)
+    const TOP = "maki-lupe";
+    const top = APPS.find((a) => a.id === TOP) || APPS.find((a) => a.status === "play" && a.play);
+    $("#topApp").innerHTML = `
+      <a class="top-name" href="app.html?id=${esc(top.id)}"><img src="${esc(top.icon)}" alt=""><span><b>${esc(top.name)}</b><small>${esc(top.tagline)}</small></span></a>
+      <p>${esc(top.short)}</p>
+      <a class="btn btn-lemon btn-big" href="${esc(top.play)}" target="_blank" rel="noopener">${esc(T("freeDl"))}</a>
+      <small class="top-note">${esc(T("st_play"))}</small>`;
+    $("#topShot").innerHTML = `<img src="${esc(top.screenshots[0])}" alt="">`;
 
-    // Zahl der Apps hochzählen
-    const count = $("#appCount");
-    if (count) {
-      let n = 0; const target = APPS.length;
-      const step = () => { n++; count.textContent = n; if (n < target) setTimeout(step, 180); };
-      count.textContent = "0"; setTimeout(step, 500);
-    }
-
-    // Filter (erscheinen automatisch, sobald es mehrere Kategorien gibt)
-    const cats = [...new Set(APPS.map((a) => a.category))];
-    const chips = $("#chips"), search = $("#search");
-    let cat = "Alle", q = "";
-    if (cats.length > 1) {
-      chips.innerHTML = ["Alle", ...cats].map((c) => `<button class="chip${c === "Alle" ? " on" : ""}" data-cat="${esc(c)}">${esc(c === "Alle" ? T("all") : cat_(c))}</button>`).join("");
-      chips.addEventListener("click", (e) => {
-        const b = e.target.closest(".chip"); if (!b) return;
-        cat = b.dataset.cat;
-        chips.querySelectorAll(".chip").forEach((x) => x.classList.toggle("on", x === b));
-        render();
-      });
-    }
-    if (search) search.addEventListener("input", () => { q = search.value.trim().toLowerCase(); render(); });
+    // Sofort ladbar (Android zuerst, weil die meisten mit dem Handy kommen) oder noch in Arbeit
+    const ready = (a) => !!(a.play || a.msstore || a.download);
+    const rank = (a) => (a.status === "play" ? 0 : a.status === "apk" ? 1 : a.play ? 2 : 3);
+    const now = APPS.filter((a) => a !== top && ready(a)).sort((a, c) => rank(a) - rank(c));
+    const later = APPS.filter((a) => !ready(a));
 
     function card(a) {
       const st = status(a.status);
@@ -85,17 +63,9 @@
         <div class="card-foot"><span class="badge ${st.cls}">${esc(a.badge || st.text)}</span><span class="more">${esc(T("view"))}</span></div>
       </a>`;
     }
-    function render() {
-      const list = APPS.filter((a) =>
-        (cat === "Alle" || a.category === cat) &&
-        (!q || (a.name + " " + a.tagline + " " + a.short + " " + cat_(a.category)).toLowerCase().includes(q)));
-      let html = list.map(card).join("");
-      if (!list.length) html = `<div class="empty">${esc(T("noApp"))}</div>`;
-      else if (cat === "Alle" && !q) html += `<div class="card soon reveal"><div class="plus">+</div><b>${esc(T("moreWork"))}</b><span>${esc(T("checkBack"))}</span></div>`;
-      grid.innerHTML = html;
-      observe();
-    }
-    render();
+    grid.innerHTML = now.map(card).join("");
+    $("#soonCount").textContent = `(${later.length})`;
+    $("#soonGrid").innerHTML = later.map((a) => `<a class="mini" href="app.html?id=${esc(a.id)}"><img src="${esc(a.icon)}" alt="" loading="lazy"><span><b>${esc(a.name)}</b><small>${esc(a.tagline)}</small></span></a>`).join("");
   }
 
   const MAIL = `<a href="mailto:service@martlsoft.com">service@martlsoft.com</a>`;

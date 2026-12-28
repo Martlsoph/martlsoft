@@ -345,3 +345,31 @@ a.guide-link:hover { color: var(--bright); text-decoration-color: var(--bright);
   .header .lang select { position: absolute; inset: 0; width: 100%; max-width: none; opacity: 0; }
   .header .nav { margin-right: 0; }
 }
+
+/* ---------- Startseite „Keep it simple.“ ---------- */
+.hero.start { padding: 120px 0 130px; }
+.top-app { background: rgba(255, 255, 255, .12); border: 1px solid rgba(255, 255, 255, .28); border-radius: var(--radius); padding: 22px; margin-top: 26px; max-width: 500px; }
+.hero.start .top-app p { font-size: 1.05rem; margin: 14px 0 18px; }
+.top-app .btn { width: 100%; justify-content: center; }
+.top-name { display: flex; align-items: center; gap: 14px; color: #fff; text-decoration: none; }
+.top-name img { width: 64px; height: 64px; border-radius: 16px; box-shadow: 0 8px 18px rgba(0, 0, 0, .25); }
+.top-name b { display: block; font-size: 1.35rem; line-height: 1.2; }
+.top-name small { font-size: .95rem; color: rgba(255, 255, 255, .85); }
+.all-link { display: inline-block; margin-top: 18px; padding: 10px 0; color: #fff; font-weight: 700; }
+.screen.shot { padding: 0; background: #000; }
+.screen.shot img { width: 100%; height: 100%; object-fit: cover; }
+#apps .apps { margin-top: 30px; }
+.soon-box { margin-top: 34px; background: #fff; border: 1px solid var(--outline); border-radius: var(--radius); padding: 6px 22px; }
+.soon-box summary { cursor: pointer; font-weight: 700; font-size: 1.1rem; padding: 16px 0; }
+.soon-box summary b { color: var(--soft); }
+.soon-box .others { margin: 6px 0 20px; }
+@media (max-width: 760px) {
+  .hero.start { padding: 92px 0 110px; }
+  .hero.start h1 { margin-bottom: .2em; }
+  .hero.start p { font-size: 1.08rem; margin: 0; }
+  .top-app { margin-top: 18px; padding: 18px; }
+  .hero.start .top-app { text-align: left; }
+  .hero.start .top-app p { margin: 12px 0 16px; }
+}
+.top-note { display: block; margin-top: 10px; text-align: center; color: rgba(255, 255, 255, .85); font-size: .9rem; }
+#ueber { overflow-x: clip; } /* kreisende Symbole machten die Seite am Handy zu breit */

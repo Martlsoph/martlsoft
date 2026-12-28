@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Martlsoft – Einfache Apps ohne Werbung für Android und Windows</title>
+  <title>Martlsoft – Keep it simple. Einfache Apps ohne Werbung</title>
   <meta name="description" content="Martlsoft entwickelt einfache Apps für Android und Windows – ohne Werbung, ohne Datensammlung. MaKi.DELTA, MaKi.TODO, MaKi.SHOP, MaKi.FILES, MaKi.TEXT, MaKi.VOL, MaKi.SOUND, MaKi.TRANS, MaKi.QR und mehr.">
   <meta name="theme-color" content="#0a2a66">
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=13">
+  <link rel="stylesheet" href="css/style.css?v=21">
 </head>
 <body data-page="index">
 <a class="skip" href="#apps" data-i18n="skip">Zum Inhalt springen</a>
@@ -27,57 +27,34 @@
   </div>
 </header>
 
-<section class="hero">
+<section class="hero start">
   <img class="hero-bg" src="img/art/hero.svg" alt="">
-  <div class="dots"></div>
-  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="blob b1"></div><div class="blob b2"></div>
   <div class="wrap hero-grid">
     <div>
-      <span class="pill" data-i18n="heroPill"><i></i> Neue Apps in Arbeit</span>
-      <h1 data-i18n="heroH1">Kleine Apps.<br><span class="hl">Große Wirkung.</span></h1>
-      <p data-i18n="heroP">Martlsoft baut Apps für Android und Windows, die einfach funktionieren. Ohne Werbung, ohne Datensammlung, mit viel Liebe zum Detail.</p>
-      <div class="btns">
-        <a class="btn btn-light" href="#apps" data-i18n="heroBtn1">Apps entdecken ↓</a>
-        <a class="btn btn-ghost" href="#ueber" data-i18n="heroBtn2">Wer steckt dahinter?</a>
-      </div>
+      <h1><span class="hl" lang="en">Keep it simple.</span></h1>
+      <p data-i18n="heroP">Apps, die du sofort verstehst: einfach, klar und in deiner Sprache.</p>
+      <div class="top-app" id="topApp"></div>
+      <a class="all-link" href="#apps" data-i18n="heroAll">Alle Apps ansehen ↓</a>
     </div>
     <div class="phone-stage" aria-hidden="true">
-      <div class="phone"><div class="screen">
-        <div class="clock" id="clock">9:41</div>
-        <div class="date" id="date">&nbsp;</div>
-        <div class="home-icons" id="homeIcons"></div>
-      </div></div>
-      <div class="floaty f1" data-i18n="float1"><em>🚫</em> 0 Werbung</div>
-      <div class="floaty f2" data-i18n="float2"><em>🔒</em> Daten bleiben bei dir</div>
+      <div class="phone"><div class="screen shot" id="topShot"></div></div>
     </div>
   </div>
   <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 50 C 240 100 480 0 720 40 S 1200 90 1440 30 V90 H0z"/></svg>
 </section>
 
-<div class="stats wrap">
-  <div class="stats-grid reveal">
-    <div class="stat"><b id="appCount">3</b><span data-i18n="navApps">Apps</span></div>
-    <div class="stat"><b>0</b><span data-i18n="statAds">Werbebanner</span></div>
-    <div class="stat"><b>0</b><span data-i18n="statTrack">Tracker</span></div>
-    <div class="stat"><b>7</b><span data-i18n="statLang">Sprachen</span></div>
-  </div>
-</div>
-
 <section class="block" id="apps">
   <div class="wrap">
     <div class="reveal">
-      <span class="eyebrow" data-i18n="appsEyebrow">Meine Apps</span>
-      <h2 data-i18n="appsH2">Alles, was Martlsoft bisher gebaut hat</h2>
-      <p class="lead" data-i18n="appsLead">Jede App macht eine Sache, und die richtig gut. Tipp auf eine App für Details, Bilder und den Download.</p>
-    </div>
-    <div class="tools">
-      <div class="chips" id="chips"></div>
-      <label class="search">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-        <input id="search" type="search" data-i18n-attr="placeholder:searchPh,aria-label:searchLabel" placeholder="App suchen …" aria-label="App suchen">
-      </label>
+      <h2 data-i18n="appsH2">Diese Apps kannst du gleich laden</h2>
+      <p class="lead" data-i18n="appsLead">Jede App macht eine Sache, und die richtig gut. Kostenlos und ohne Werbung.</p>
     </div>
     <div class="apps" id="appGrid"></div>
+    <details class="soon-box">
+      <summary><span data-i18n="soonH">Diese Apps kommen bald</span> <b id="soonCount"></b></summary>
+      <div class="others" id="soonGrid"></div>
+    </details>
   </div>
 </section>
 
@@ -189,8 +166,8 @@
   </div>
 </footer>
 
-<script src="js/apps.js?v=15"></script>
-<script src="js/i18n.js?v=13"></script>
+<script src="js/apps.js?v=21"></script>
+<script src="js/i18n.js?v=21"></script>
 <script>
   /* App-Symbole kreisen um das Logo */
   (function () {
