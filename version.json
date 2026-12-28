@@ -1,6 +1,6 @@
 {
     "hinweis":  "Aktuelle Versionen der Martlsoft-Windows-Programme. Wird von Pruefsummen-erstellen.ps1 erzeugt - nicht von Hand aendern.",
-    "erstellt":  "2026-12-11",
+    "erstellt":  "2026-12-26",
     "apps":  {
                  "maki-delta":  {
                                     "name":  "MaKi.DELTA",
@@ -53,19 +53,19 @@
                                },
                  "maki-weather":  {
                                       "name":  "MaKi.WEATHER",
-                                      "version":  "1.0.12",
-                                      "datum":  "2026-11-25",
+                                      "version":  "1.0.13",
+                                      "datum":  "2026-12-13",
                                       "seite":  "https://martlsoft.com/app.html?id=maki-weather#download",
                                       "dateien":  {
                                                       "setup":  {
-                                                                    "datei":  "MaKi.WEATHER-Setup-1.0.12.exe",
-                                                                    "groesse":  2220302,
-                                                                    "sha256":  "cf5e3db3a0237508367643c0267d09a96b8bc8e4fb7b6c10d0dbe936dde6c574"
+                                                                    "datei":  "MaKi.WEATHER-Setup-1.0.13.exe",
+                                                                    "groesse":  2219819,
+                                                                    "sha256":  "89f767a598e7dad2145955a2328eab981ac28b94b33db50a721755a6f4655c6c"
                                                                 },
                                                       "zip":  {
-                                                                  "datei":  "MaKi.WEATHER-1.0.12-portable.zip",
-                                                                  "groesse":  179998,
-                                                                  "sha256":  "d7f4e967ff21276adaefe8cab670a10b3a38ee92f610740bce41ed08ab65bf56"
+                                                                  "datei":  "MaKi.WEATHER-1.0.13-portable.zip",
+                                                                  "groesse":  179588,
+                                                                  "sha256":  "bc7536b8523172c95c937ea401993bbad24428e13778ce6e6d10546bf8060937"
                                                               }
                                                   }
                                   }

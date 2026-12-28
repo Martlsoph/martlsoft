@@ -60,7 +60,7 @@ const APPS = [
       "Mehrere Orte als Zuhause, Hotel/Unterwegs, Urlaub oder Sonstiger Ort",
       "Suche nach Ortsname oder Postleitzahl – oder einfach den aktuellen Standort nehmen",
       "Ortszeit mit Zeitzone (z. B. MEZ) für jeden Ort",
-      "Deutsch, Englisch, Spanisch, Französisch und Italienisch, hell und dunkel",
+      "Deutsch, Englisch, Spanisch und Französisch, hell und dunkel",
       "°C oder °F, km/h, m/s, mph oder Knoten",
       "Kein Konto, keine Werbung, kein Tracking"
     ],
@@ -73,24 +73,24 @@ const APPS = [
       "img/screenshots/maki-weather-pc-2-santo-domingo-dunkel.png"
     ],
     download: {
-      version: "1.0.12",
-      date: "November 2026",
+      version: "1.0.13",
+      date: "Dezember 2026",
       requirements: "Windows 10 oder 11 (64 Bit) mit Microsoft Edge (vorinstalliert) oder Google Chrome und eine Internetverbindung (für Wetter, Radar und Karte)",
       files: [
         {
           label: "Installieren",
           hint: "empfohlen",
-          file: "downloads/maki-weather/MaKi.WEATHER-Setup-1.0.12.exe",
+          file: "downloads/maki-weather/MaKi.WEATHER-Setup-1.0.13.exe",
           size: "2,1 MB",
-          sha256: "cf5e3db3a0237508367643c0267d09a96b8bc8e4fb7b6c10d0dbe936dde6c574",
+          sha256: "89f767a598e7dad2145955a2328eab981ac28b94b33db50a721755a6f4655c6c",
           text: "Mit Startmenü-Eintrag und auf Wunsch Desktop-Symbol. Keine Administratorrechte nötig. Entfernen über <b>Einstellungen → Apps</b>."
         },
         {
           label: "Ohne Installation (ZIP)",
           hint: "z. B. für den USB-Stick",
-          file: "downloads/maki-weather/MaKi.WEATHER-1.0.12-portable.zip",
-          size: "176 KB",
-          sha256: "d7f4e967ff21276adaefe8cab670a10b3a38ee92f610740bce41ed08ab65bf56",
+          file: "downloads/maki-weather/MaKi.WEATHER-1.0.13-portable.zip",
+          size: "175 KB",
+          sha256: "bc7536b8523172c95c937ea401993bbad24428e13778ce6e6d10546bf8060937",
           text: "Entpacken und <b>MaKi.WEATHER.exe</b> starten. Nichts wird installiert – zum Entfernen einfach den Ordner löschen."
         }
       ],
@@ -237,6 +237,9 @@ const APPS = [
     icon: "img/apps/maki-files.svg",
     art: "img/art/dateien.svg",
     status: "apk",
+    badge: "Android-App · Windows im Microsoft Store",
+    platformText: "Für Android 10 oder neuer · Windows im Microsoft Store",
+    msstore: "https://apps.microsoft.com/detail/9MTPJ9R9K65G",
     download: {
       version: "1.2",
       date: "Dezember 2026",
@@ -257,7 +260,6 @@ const APPS = [
         "<b>Installieren</b> tippen. MaKi.FILES fragt beim ersten Start nach dem Zugriff auf alle Dateien – das braucht ein Dateimanager."
       ]
     },
-    msstore: "https://apps.microsoft.com/detail/9MTPJ9R9K65G",
     play: "",
     neu: true,
     description:
