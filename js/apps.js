@@ -639,15 +639,17 @@ const APPS = [
     platformText: "Für Windows 10 und 11 · für Android",
     play: "https://play.google.com/store/apps/details?id=de.maki.quiz",
     neu: true,
-    description: "MaKi.QUIZ ist dein Quiz zum Mitlernen: Über 1.000 Fragen aus Geschichte, Geografie, Biologie, Chemie, Physik, Mathematik, Deutsch und Literatur, Kunst und Musik, Sport, Technik sowie Religion und Philosophie – vom leichten Einstieg bis zum Abiturniveau. Eine Runde hat zehn Fragen, du wählst Schwierigkeit und Thema. Mehrere Profile haben jeweils einen eigenen Lernstand, Ranglisten und Pokale sorgen für Ehrgeiz. Fragen, die du falsch beantwortet hast, übst du gezielt als Wackelkandidaten nach. Die App läuft komplett offline, ohne Konto und ohne Werbung. Die Windows-Version kannst du hier kostenlos herunterladen, die Android-Version gibt es bei Google Play.",
+    description: "MaKi.QUIZ ist dein Quiz zum Mitlernen: Über 1.000 Fragen aus Geschichte, Geografie, Biologie, Chemie, Physik, Mathematik, Deutsch und Literatur, Kunst und Musik, Sport, Technik sowie Religion und Philosophie – vom leichten Einstieg bis zum Abiturniveau. Eine Runde hat zehn Fragen, du wählst Schwierigkeit und Thema. Mehrere Profile haben jeweils einen eigenen Lernstand, Ranglisten und Pokale sorgen für Ehrgeiz. Fragen, die du falsch beantwortet hast, übst du gezielt als Wackelkandidaten nach. Neu in der Windows-Version 1.2: Aus deinem eigenen Text, einer PDF- oder Word-Datei erstellt eine KI ein Quiz für dich. Das Standardquiz läuft offline, ohne Konto und ohne Werbung. Die Windows-Version kannst du hier kostenlos herunterladen, die Android-Version gibt es bei Google Play.",
     features: [
-      "Über 1.000 Fragen in 12 Themen, leicht, mittel und schwer",
+      "Neu für Windows: eigenes Quiz aus Text, PDF oder Word – eine KI erstellt die Fragen (gratis: 1 eigenes Quiz)",
+      "Über 1.000 Fragen in 11 Themen, leicht, mittel und schwer",
       "Vier Fragetypen: Multiple Choice, Lückentext, Wahr/Falsch und Eingabe",
       "Runden mit 10 Fragen, Auswahl nach Thema oder Bereich",
       "Mehrere Profile mit eigenem Lernstand, gemeinsame Ranglisten für Woche, Monat und Jahr",
       "Pokale, Punkte mit Serienbonus und Wackelkandidaten zum Nachüben",
       "Backup als Datei – Spielstände auf einen anderen PC mitnehmen",
-      "Komplett offline, kein Konto, keine Werbung, kein Tracking"
+      "Standardquiz offline, kein Konto, keine Werbung, kein Tracking",
+      "Nur für ein eigenes Quiz wird der Text deiner Quelle an martlsoft.com und die KI Claude (Anthropic, USA) gesendet"
     ],
     screenshots: [
       "img/screenshots/maki-quiz-pc-start.png",
@@ -657,24 +659,24 @@ const APPS = [
       "img/screenshots/maki-quiz-handy-ergebnis.png"
     ],
     download: {
-      version: "1.0.0",
-      date: "November 2026",
-      requirements: "Windows 10 oder 11 (64 Bit) mit Microsoft Edge (vorinstalliert) oder Google Chrome. Internet wird nicht gebraucht.",
+      version: "1.2.0",
+      date: "Dezember 2026",
+      requirements: "Windows 10 oder 11 (64 Bit) mit Microsoft Edge (vorinstalliert) oder Google Chrome. Internet nur, um ein eigenes Quiz zu erstellen.",
       files: [
         {
           label: "Installieren",
           hint: "empfohlen",
-          file: "downloads/maki-quiz/MaKi.QUIZ-Setup-1.0.0.exe",
-          size: "2,2 MB",
-          sha256: "2b816abf441ee285ac72b79c38512a1d921b4ca22677a6cec3ac56d88dbd9281",
+          file: "downloads/maki-quiz/MaKi.QUIZ-Setup-1.2.0.exe",
+          size: "2,7 MB",
+          sha256: "5639efa6ff9d511aae174a85d7961d10be8a727aa0925a5d0f2be15136238647",
           text: "Mit Startmenü-Eintrag und auf Wunsch Desktop-Symbol. Keine Administratorrechte nötig. Entfernen über <b>Einstellungen → Apps</b>."
         },
         {
           label: "Ohne Installation (ZIP)",
           hint: "z. B. für den USB-Stick",
-          file: "downloads/maki-quiz/MaKi.QUIZ-1.0.0-portable.zip",
-          size: "244 KB",
-          sha256: "742726e67227f237a98ad1671215a8797d344b262c35abf75fe87c134895f49a",
+          file: "downloads/maki-quiz/MaKi.QUIZ-1.2.0-portable.zip",
+          size: "854 KB",
+          sha256: "f6d2813de55456d521efc3f9199c5bb0ee751b0ef3b6035056af2b1c29349dce",
           text: "Entpacken und <b>MaKi.QUIZ.exe</b> starten. Nichts wird installiert – zum Entfernen einfach den Ordner löschen."
         }
       ],
