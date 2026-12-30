@@ -11,7 +11,7 @@ New-Item -ItemType Directory $out | Out-Null
 
 # Nur die Website-Dateien kopieren (kein .git, keine Anleitungen, kein Skript)
 $skip = @(".git", ".gitignore", ".nojekyll", "ANLEITUNG-IONOS.md", "TODO.md", "daten")
-Get-ChildItem $src -Force | Where-Object { $skip -notcontains $_.Name -and $_.Extension -ne ".ps1" } | ForEach-Object {
+Get-ChildItem $src -Force | Where-Object { $skip -notcontains $_.Name -and $_.Extension -ne ".ps1" -and $_.Extension -ne ".bat" } | ForEach-Object {
   Copy-Item $_.FullName -Destination $out -Recurse -Force
 }
 
