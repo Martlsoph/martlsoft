@@ -501,7 +501,7 @@ const APPS = [
       "Wischen: links ins Archiv, rechts „Lesenswert“ – mit Rückgängig",
       "Suche über alle Artikel und „Mehr zum Thema“ aus anderen Quellen",
       "Offline lesen und Quellen als Datei sichern oder übertragen",
-      "Deutsch, Englisch, Spanisch, Französisch und Italienisch"
+      "Deutsch, Englisch, Spanisch, Französisch"
     ],
     screenshots: [
       "img/screenshots/maki-news-feed.png",
@@ -558,7 +558,7 @@ const APPS = [
       "Standbild: weiter vergrößern, verschieben, speichern oder teilen",
       "Kontrast: Normal, Invertiert oder Gelb auf Schwarz",
       "Merkt sich Zoomstufe und Kontrast",
-      "Deutsch, Englisch, Spanisch (auch dominikanisch), Französisch, Italienisch und Portugiesisch (Brasilien und Portugal)",
+      "Deutsch, Englisch, Spanisch (auch dominikanisch), Französisch und Portugiesisch (Brasilien und Portugal)",
       "Nur die Kamera-Berechtigung – kein Internet, keine Werbung, kein Konto"
     ],
     screenshots: [
@@ -589,7 +589,7 @@ const APPS = [
       "Links zu Live-Tickern und Tabellen",
       "Wett-Werbung per Schalter ausblenden",
       "Lesemodus, Suche, Wischen ins Archiv und offline lesen",
-      "Deutsch, Englisch, Spanisch (auch dominikanisch), Französisch und Italienisch"
+      "Deutsch, Englisch, Spanisch (auch dominikanisch), Französisch"
     ],
     screenshots: [
       "img/screenshots/maki-sport-feed.png",
